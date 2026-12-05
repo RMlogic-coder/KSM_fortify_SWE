@@ -1,0 +1,18 @@
+# Deliverables index
+
+One line per finished task: what you can now use and where it is.
+
+- T001 (2026-11-08): the whole project mapped into the pipeline template. See `DELIVERABLES/T001_map-and-migration/MIGRATION_REPORT.md`; the map itself is `ACTIVE_DOCS/PROJECT_MAP.md`.
+- E001 (2026-11-08): PY now lives under the KSM_ECOSYSTEM master (one zip, scope `py`); see `ECOSYSTEM/PLANS/E001_ecosystem_build.md` at the master root.
+- T002 (2026-11-09): the Firebase rules now have versioned `ext` slots (CHG-001). Use: publish `DELIVERABLES/T002_extension-slots/database.rules.NEW.json` once, following `OWNER_STEPS.md` there. Wire text for every platform: `CODE/firebase/DATA_LAYOUT.md` "Extension slots".
+- T003 (2026-11-09): generic extension layer in code: `TaskOps.set_ext`, `TaskStore.set_ext/every_task/get_task`, tolerant reader `app/task_ext.py`, vector `task_ext_read.json`. No screen uses it yet (T004 onward). See `DELIVERABLES/T003_ext-layer/README.md`.
+- T004 (2026-11-09): code for Done, Reopen, Edit and the completed list: `TaskStore.set_done/reopen_task/edit_task/done_tasks`, `add_task(estimate_min, note)`. No screen yet (T007, T008). See `DELIVERABLES/T004_done-edit/README.md`.
+- T005 (2026-11-09): the work-session engine as code: `app/work_sessions.py` (`WorkSessions`: start/stop, check-ins, heartbeat recovery, manual sessions, day split). No screen, ticker or shutdown hook yet (T007). See `DELIVERABLES/T005_work-sessions/README.md`.
+- T006 (2026-11-09): efficiency math and completion glue as code: `app/task_review.py` (`compute_math` f1, `complete`, `rate`, `refresh_math`), vector `completion_efficiency.json`. No screen yet (T007, T008). See `DELIVERABLES/T006_efficiency-math/README.md`.
+- T007 (2026-11-09): the page-facing API for Phase 7: `WebAPI` start/stop work, check-in, manual sessions, done/reopen/rating, edit task, `get_done_tasks`, `shutdown_work`, `work` in `get_snapshot`. No screen yet (T008, T009). See `DELIVERABLES/T007_webapi-work/README.md`.
+- T011 (2026-11-09): proof that old and new clients coexist: `tests/test_compat_matrix.py` (frozen 6C-4 client replica, four-way matrix, cases M1 to M7) and shared vector `compat_matrix.json`. No app code changed. See `DELIVERABLES/T011_compat-proof/README.md`.
+- T008 (2026-11-09): the Matrix tab screens for Phase 7: Start/Stop work, Done with rating, Edit, running-task highlight, "Working:" clock in the top bar, check-in dialog, optional Estimate when adding. UI suite 70 passed; real window NOT yet checked. See `DELIVERABLES/T008_matrix-ui/README.md`.
+- T012 (2026-11-09): the legacy migration tool `migrate_legacy.py` (inventory, plan file, dry run, apply with backup and typed confirmation, verify, undo) for bringing old deleted tasks into the DONE tab. Tested on an in-memory database only; NOT run against Firebase (that is T013, with you). See `DELIVERABLES/T012_legacy-migration-tool/README.md`.
+- T009 (2026-11-09): the DONE tab: list of completed tasks, full detail (created, completed, cell, deadline margin, times, sessions by day, efficiency, your rating), add/edit/delete session, Reopen, migrated-task label. UI suite 80 passed; real window NOT yet checked. See `DELIVERABLES/T009_done-tab/README.md`.
+- T010 (2026-11-09): Phase 7 check: all automatic suites run (pytest 991, UI 80, rules simulator 134, vectors PASS) and `OWNER_CHECKLIST.md`, 25 numbered real-world steps (rules, screens, timer safety, old phone, T013 preparation). Real emulator and every owner step NOT run
+- OWNER_RUN (2026-11-09): `OWNER_GUIDE.md` is the step-by-step procedure for your real-world checks (40 steps: rules, screens, timer, phone, migration, housekeeping) and `OWNER_PROGRESS.md` is the checklist Claude keeps from your reports. Start with block 0 and step 2.

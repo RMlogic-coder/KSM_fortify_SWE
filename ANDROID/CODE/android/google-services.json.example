@@ -1,0 +1,8 @@
+{
+  "_note": "Example only. The real google-services.json stays on your PC and is imported in Settings (phase A2). Never put it in a zip you share.",
+  "project_info": { "project_number": "123456789012", "project_id": "your-project-id",
+    "firebase_url": "https://your-project-id-default-rtdb.firebaseio.com" },
+  "client": [ { "client_info": { "mobilesdk_app_id": "1:123456789012:android:abcdef0123456789",
+      "android_client_info": { "package_name": "com.ksm.central.v2" } },
+    "api_key": [ { "current_key": "AIza_example_not_a_real_key" } ] } ]
+}

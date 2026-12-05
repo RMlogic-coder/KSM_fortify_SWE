@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_matrix" android:icon="@drawable/ic_grid" android:title="@string/tab_matrix" />
+    <item android:id="@+id/nav_chat" android:icon="@drawable/ic_chat" android:title="@string/tab_chat" />
+    <item android:id="@+id/nav_strategy" android:icon="@drawable/ic_strategy" android:title="@string/tab_strategy" />
+    <item android:id="@+id/nav_scan" android:icon="@drawable/ic_camera" android:title="@string/tab_scan" />
+    <item android:id="@+id/nav_sync" android:icon="@drawable/ic_cloud" android:title="@string/tab_sync" />
+</menu>

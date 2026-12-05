@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KSM_Fortify — Personal Operating System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="ksm-root" data-theme="forest">
+
+  <!-- VERTICAL SIDEBAR -->
+  <aside id="ksm-sidebar" aria-label="Primary Navigation">
+    <div class="ksm-brand">
+      <div class="ksm-brand-mark" aria-hidden="true">KF</div>
+      <div class="ksm-brand-text">
+        <span class="ksm-brand-name">KSM_Fortify</span>
+        <span class="ksm-brand-sub">LIFE OS · COMMAND</span>
+      </div>
+    </div>
+
+    <nav id="ksm-tabnav" role="tablist" aria-orientation="vertical">
+      <button class="ksm-tbtn" data-tab="overview" data-tooltip="Overview" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        <span class="ksm-nav-label">Overview</span>
+      </button>
+      <button class="ksm-tbtn active" data-tab="matrix" data-tooltip="Matrix" role="tab" aria-selected="true">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+        <span class="ksm-nav-label">Matrix</span>
+      </button>
+      <button class="ksm-tbtn" data-tab="chat" data-tooltip="AI Assistant" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span class="ksm-nav-label">AI Assistant</span>
+      </button>
+      <button class="ksm-tbtn" data-tab="strategy" data-tooltip="Strategy" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>
+        <span class="ksm-nav-label">Strategy</span>
+      </button>
+      <button class="ksm-tbtn" data-tab="screen" data-tooltip="Screen Scan" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <span class="ksm-nav-label">Screen Scan</span>
+      </button>
+      <button class="ksm-tbtn" data-tab="mobile" data-tooltip="Mobile Sync" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+        <span class="ksm-nav-label">Mobile Sync</span>
+      </button>
+      <button class="ksm-tbtn" data-tab="prompts" data-tooltip="Prompts" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+        <span class="ksm-nav-label">Prompts</span>
+      </button>
+      <button class="ksm-tbtn" data-tab="settings" data-tooltip="Settings" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span class="ksm-nav-label">Settings</span>
+      </button>
+      <button class="ksm-tbtn" data-tab="debug" data-tooltip="Debug Log" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+        <span class="ksm-nav-label">Debug Log</span>
+      </button>
+    </nav>
+
+    <div class="ksm-sidebar-footer">
+      <button id="ksm-sidebar-toggle" type="button" title="Collapse or expand sidebar" aria-label="Toggle sidebar">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        <span class="ksm-sidebar-footer-text">Collapse</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- MAIN SHELL -->
+  <div id="ksm-main-shell">
+    <header id="ksm-topbar">
+      <div class="ksm-topbar-left">
+        <button id="ksm-mobile-menu-btn" type="button" aria-label="Open navigation">☰</button>
+        <span id="ksm-title">KSM_FORTIFY — COMMAND CENTRE</span>
+        <span class="ksm-tagline-pill">Your Life. Your Priorities. Your Command Centre.</span>
+      </div>
+      <div class="ksm-topbar-right">
+        <span id="ksm-working" hidden></span>
+        <span id="ksm-clock">--</span>
+        <span id="ksm-syncchip" class="ksm-syncchip off" data-state="off" title="Online copy status">Off</span>
+        <div id="ksm-themerow"></div>
+      </div>
+    </header>
+
+    <div id="ksm-banner" hidden></div>
+
+    <main id="ksm-panes">
+
+      <!-- OVERVIEW -->
+      <section class="ksm-pane" id="ksm-pane-overview" aria-label="Overview Dashboard">
+        <div class="ksm-ov-header">
+          <div>
+            <h2>Command Overview</h2>
+            <p class="ksm-ov-sub">Live operational metrics derived from your active matrix and completed task history.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="ksm-btn ghost sm" id="ksm-ov-open-done" type="button">Completed History</button>
+            <button class="ksm-btn sm" id="ksm-ov-open-matrix" type="button">Open Matrix</button>
+          </div>
+        </div>
+
+        <div class="ksm-kpi-grid">
+          <div class="ksm-kpi-card">
+            <div class="ksm-kpi-label">Total Tasks</div>
+            <div class="ksm-kpi-val" id="ksm-ov-total">0</div>
+            <div class="ksm-kpi-hint" id="ksm-ov-total-hint">Active + completed</div>
+          </div>
+          <div class="ksm-kpi-card accent">
+            <div class="ksm-kpi-label">Completed</div>
+            <div class="ksm-kpi-val" id="ksm-ov-done">0</div>
+            <div class="ksm-kpi-hint" id="ksm-ov-done-hint">Recorded completions</div>
+          </div>
+          <div class="ksm-kpi-card warn">
+            <div class="ksm-kpi-label">Pending</div>
+            <div class="ksm-kpi-val" id="ksm-ov-pending">0</div>
+            <div class="ksm-kpi-hint" id="ksm-ov-pending-hint">In Eisenhower Matrix</div>
+          </div>
+          <div class="ksm-kpi-card danger">
+            <div class="ksm-kpi-label">Overdue</div>
+            <div class="ksm-kpi-val" id="ksm-ov-overdue">0</div>
+            <div class="ksm-kpi-hint" id="ksm-ov-overdue-hint">Past deadline</div>
+          </div>
+        </div>
+
+        <div class="ksm-ov-grid">
+          <div class="ksm-panel">
+            <div class="ksm-panel-head">
+              <p class="ksm-panel-title urgent" style="margin:0">Today's Priorities (High Impact / Urgent)</p>
+            </div>
+            <div class="ksm-ov-list" id="ksm-ov-priorities"></div>
+          </div>
+          <div class="ksm-panel">
+            <div class="ksm-panel-head">
+              <p class="ksm-panel-title" style="margin:0">Upcoming Deadlines</p>
+            </div>
+            <div class="ksm-ov-list" id="ksm-ov-deadlines"></div>
+          </div>
+        </div>
+
+        <div class="ksm-panel">
+          <div class="ksm-panel-head">
+            <p class="ksm-panel-title" style="margin:0">Weekly Productivity &amp; Completion Trend (Last 7 Days)</p>
+            <span class="ksm-badge-count" id="ksm-ov-week-count">0 completed</span>
+          </div>
+          <div class="ksm-ov-chart" id="ksm-ov-chart"></div>
+        </div>
+      </section>
+
+      <!-- MATRIX (DEFAULT LANDING PAGE) -->
+      <section class="ksm-pane visible" id="ksm-pane-matrix" aria-label="Eisenhower Matrix">
+        <div id="ksm-matrix-layout">
+          <div id="ksm-matrix-main">
+            <div class="ksm-matrix-toolbar">
+              <div class="ksm-matrix-toolbar-left">
+                <h2 class="ksm-view-title">Eisenhower Matrix</h2>
+                <span class="ksm-badge-count" id="ksm-matrix-count">0 active</span>
+                <button class="ksm-btn ghost sm" id="ksm-open-done-btn" data-tab-jump="done" type="button">Completed Tasks</button>
+              </div>
+              <div id="ksm-warp-row">
+                <span>Warp Days:</span>
+                <input type="number" id="ksm-warp-d" value="0" aria-label="Warp days" />
+                <span>Hours:</span>
+                <input type="number" id="ksm-warp-h" value="0" aria-label="Warp hours" />
+                <button class="ksm-btn ghost sm" id="ksm-apply-warp" type="button">Apply Warp (testing)</button>
+              </div>
+            </div>
+
+            <div class="ksm-grid-headers">
+              <span></span>
+              <span>VERY IMPORTANT</span>
+              <span>MODERATE</span>
+              <span>LESS IMPORTANT</span>
+            </div>
+            <div class="ksm-grid-body" id="ksm-grid"></div>
+          </div>
+
+          <aside id="ksm-side" aria-label="Task Controls and Details">
+            <div class="ksm-side-lists">
+              <div class="ksm-panel">
+                <p class="ksm-panel-title urgent">URGENT NOW</p>
+                <div class="ksm-list" id="ksm-urgent-list"></div>
+              </div>
+              <div class="ksm-panel">
+                <p class="ksm-panel-title todo">TO-DO</p>
+                <div class="ksm-list" id="ksm-todo-list"></div>
+              </div>
+            </div>
+
+            <div class="ksm-panel">
+              <p class="ksm-panel-title" style="color:var(--text2)">ADD TASK</p>
+              <label class="ksm-flabel" for="ksm-f-title">Title</label>
+              <input type="text" id="ksm-f-title" placeholder="What needs to get done?" />
+              <div class="ksm-form-row">
+                <div>
+                  <label class="ksm-flabel" for="ksm-f-imp">Importance</label>
+                  <select id="ksm-f-imp"><option value="3">3 — Very Important</option><option value="2">2 — Moderate</option><option value="1">1 — Less Important</option></select>
+                </div>
+                <div>
+                  <label class="ksm-flabel" for="ksm-f-urg">Urgency</label>
+                  <select id="ksm-f-urg"><option value="3">3 — Very Urgent (R1)</option><option value="2">2 — Moderate (R2)</option><option value="1">1 — Less Urgent (R3)</option></select>
+                </div>
+              </div>
+              <div class="ksm-form-row">
+                <div>
+                  <label class="ksm-flabel" for="ksm-f-date">Deadline date</label>
+                  <input type="date" id="ksm-f-date" />
+                </div>
+                <div>
+                  <label class="ksm-flabel" for="ksm-f-time">Deadline time</label>
+                  <input type="time" id="ksm-f-time" value="23:59:59" step="1" />
+                </div>
+              </div>
+              <label class="ksm-flabel" for="ksm-f-est">Estimate (minutes, optional)</label>
+              <input type="number" id="ksm-f-est" min="1" placeholder="e.g. 45" />
+              <button class="ksm-btn block" id="ksm-add-task" type="button">+ ADD TASK</button>
+            </div>
+
+            <div class="ksm-panel" style="flex:1;min-height:160px;overflow:auto">
+              <p class="ksm-panel-title" style="color:var(--text2)">TASK DETAILS</p>
+              <div id="ksm-detail-body">
+                <p class="ksm-empty-hint">Select a task card to inspect details, start a focus timer, or edit.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- DONE (accessible via Matrix toolbar & Overview) -->
+      <section class="ksm-pane" id="ksm-pane-done" aria-label="Completed Tasks">
+        <div id="ksm-done-layout">
+          <div id="ksm-done-main">
+            <div class="ksm-panel">
+              <div class="ksm-panel-head">
+                <p class="ksm-panel-title" style="margin:0;color:var(--text2)">COMPLETED TASKS (newest first)</p>
+                <button class="ksm-btn ghost sm" id="ksm-done-back-matrix" type="button">Back to Matrix</button>
+              </div>
+              <div id="ksm-done-list"></div>
+            </div>
+          </div>
+          <div id="ksm-done-side">
+            <div class="ksm-panel">
+              <p class="ksm-panel-title" style="color:var(--text2)">DONE TASK DETAILS</p>
+              <div id="ksm-done-detail"><p class="ksm-empty-hint">Click a completed task to see details.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI ASSISTANT -->
+      <section class="ksm-pane" id="ksm-pane-chat" aria-label="AI Assistant">
+        <div id="ksm-chat-display"></div>
+        <div id="ksm-chat-controls">
+          <button class="ksm-btn danger sm" id="ksm-clear-chat" type="button">Start New Chat (clear context)</button>
+        </div>
+        <div id="ksm-chat-entry-row">
+          <input type="text" id="ksm-chat-entry" placeholder="Ask KSM_Fortify AI or create tasks naturally..." />
+          <button class="ksm-btn" id="ksm-chat-send" type="button">SEND</button>
+        </div>
+      </section>
+
+      <!-- STRATEGY -->
+      <section class="ksm-pane" id="ksm-pane-strategy" aria-label="Strategy">
+        <div class="ksm-module-header">
+          <div id="ksm-strategy-title">STRATEGIC DATA ANALYSIS</div>
+          <button class="ksm-btn" id="ksm-run-audit" type="button">RUN FULL MATRIX AUDIT</button>
+        </div>
+        <div id="ksm-audit-display"></div>
+      </section>
+
+      <!-- SCREEN SCAN -->
+      <section class="ksm-pane" id="ksm-pane-screen" aria-label="Screen Scan">
+        <div id="ksm-screen-controls">
+          <button class="ksm-btn" id="ksm-scan-btn" type="button">SCAN MY SCREEN</button>
+          <label class="ksm-check"><input type="checkbox" id="ksm-scan-hide" checked /> Hide this window while capturing</label>
+          <label class="ksm-check">Display
+            <select id="ksm-scan-monitor">
+              <option value="1">Primary</option>
+              <option value="2">Second</option>
+              <option value="0">All (stitched)</option>
+            </select>
+          </label>
+          <input type="text" id="ksm-scan-question" placeholder="Optional: ask something specific about the screen..." />
+        </div>
+        <div id="ksm-scan-status">Ready.</div>
+        <div id="ksm-scan-body">
+          <div id="ksm-scan-left">
+            <p class="ksm-panel-title" style="color:var(--text2)">LAST SCREENSHOT</p>
+            <img id="ksm-scan-preview" alt="Last screen capture preview" />
+            <div id="ksm-scan-meta"></div>
+          </div>
+          <div id="ksm-scan-result">Press "SCAN MY SCREEN". The app takes a screenshot, sends it to the AI with the prompt in prompts/screen_analyzer.txt, and the answer appears here.
+Note: the screenshot is uploaded to Google's Gemini API.</div>
+        </div>
+      </section>
+
+      <!-- MOBILE SYNC -->
+      <section class="ksm-pane" id="ksm-pane-mobile" aria-label="Mobile Sync">
+        <div id="ksm-bridge-status">
+          <span class="ksm-dot bad" id="ksm-bridge-dot"></span>
+          <span id="ksm-bridge-text">Checking Firebase sync status...</span>
+        </div>
+        <div id="ksm-syncpanel" class="ksm-panel">
+          <div class="ksm-panel-title">ONLINE COPY</div>
+          <div id="ksm-sync-last">Last sync: checking...</div>
+          <div id="ksm-sync-btns">
+            <button class="ksm-btn" id="ksm-sync-now" type="button">SYNC NOW</button>
+            <button class="ksm-btn ghost" id="ksm-sync-export" type="button">EXPORT CLOUD DATA</button>
+          </div>
+          <div id="ksm-sync-msg" role="status" aria-live="polite"></div>
+          <div id="ksm-sync-note">Nothing is uploaded unless you turn on an "Online copy" switch in the SETTINGS tab. Export only downloads what is already kept online, as a file on this computer.</div>
+        </div>
+        <div id="ksm-bridge-log"></div>
+      </section>
+
+      <!-- PROMPTS -->
+      <section class="ksm-pane" id="ksm-pane-prompts" aria-label="Prompts">
+        <div id="ksm-pr-top">
+          <div id="ksm-pr-roles" role="group" aria-label="Prompt for"></div>
+          <div id="ksm-pr-status" role="status" aria-live="polite"></div>
+        </div>
+        <div id="ksm-pr-notes" class="ksm-set-notice warn" hidden></div>
+        <div id="ksm-pr-msg" role="status" aria-live="polite"></div>
+        <div id="ksm-pr-list"></div>
+        <div id="ksm-pr-editor" class="ksm-set-card" hidden>
+          <div id="ksm-pr-head"></div>
+          <div id="ksm-pr-conflict" class="ksm-set-notice warn" hidden></div>
+          <div id="ksm-pr-blocks"></div>
+          <div id="ksm-pr-problems"></div>
+          <div id="ksm-pr-actions" class="ksm-set-row-actions">
+            <button class="ksm-btn" id="ksm-pr-save" type="button">Save</button>
+            <input type="text" id="ksm-pr-newname" placeholder="Name for a new prompt" maxlength="100" aria-label="Name for a new prompt" />
+            <button class="ksm-btn ghost" id="ksm-pr-saveas" type="button">Save as new</button>
+            <button class="ksm-btn ghost" id="ksm-pr-addblock" type="button">Add your own block</button>
+            <button class="ksm-btn ghost" id="ksm-pr-previewbtn" type="button">Preview</button>
+            <button class="ksm-btn ghost" id="ksm-pr-historybtn" type="button">History</button>
+            <button class="ksm-btn ghost" id="ksm-pr-active" type="button">Set in use</button>
+            <button class="ksm-btn ghost" id="ksm-pr-reset" type="button">Reset prompt</button>
+            <button class="ksm-btn ghost" id="ksm-pr-delete" type="button">Delete</button>
+          </div>
+        </div>
+        <div id="ksm-pr-preview" class="ksm-set-card" hidden></div>
+        <div id="ksm-pr-history" class="ksm-set-card" hidden></div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="ksm-pane" id="ksm-pane-settings" aria-label="Settings">
+        <div id="ksm-set-top">
+          <div id="ksm-set-storage"></div>
+          <div id="ksm-set-actions">
+            <input type="text" id="ksm-set-search" placeholder="Filter settings..." aria-label="Filter settings" />
+            <button class="ksm-btn ghost sm" id="ksm-set-import-btn" type="button">Import .env</button>
+            <button class="ksm-btn ghost sm" id="ksm-set-backup-btn" type="button">Backup</button>
+            <button class="ksm-btn ghost sm" id="ksm-set-restore-btn" type="button">Restore</button>
+            <button class="ksm-btn ghost sm" id="ksm-set-history-btn" type="button">History</button>
+            <button class="ksm-btn ghost sm" id="ksm-set-folder-btn" type="button">Open folder</button>
+          </div>
+        </div>
+        <div id="ksm-set-shared" class="ksm-set-card" hidden></div>
+        <div id="ksm-set-legacy" class="ksm-set-notice" hidden></div>
+        <div id="ksm-set-restart" class="ksm-set-notice warn" hidden></div>
+        <div id="ksm-set-status" role="status" aria-live="polite"></div>
+        <div id="ksm-set-import" class="ksm-set-card" hidden>
+          <p class="ksm-panel-title">IMPORT FROM .ENV TEXT</p>
+          <textarea id="ksm-set-import-text" rows="5" spellcheck="false"
+            placeholder="Paste the contents of an .env file here, for example:&#10;GROQ_API_KEY=gsk_...&#10;GEMINI_API_KEY=AIza..."></textarea>
+          <div class="ksm-set-row-actions">
+            <label class="ksm-check"><input type="checkbox" id="ksm-set-import-over" /> Replace values I already saved</label>
+            <button class="ksm-btn" id="ksm-set-import-go" type="button">Import pasted text</button>
+            <button class="ksm-btn ghost" id="ksm-set-import-file" type="button">Choose file...</button>
+            <button class="ksm-btn ghost" id="ksm-set-import-close" type="button">Close</button>
+          </div>
+          <div id="ksm-set-import-result"></div>
+        </div>
+        <div id="ksm-set-history" class="ksm-set-card" hidden></div>
+        <div id="ksm-set-groups"></div>
+      </section>
+
+      <!-- DEBUG LOG -->
+      <section class="ksm-pane" id="ksm-pane-debug" aria-label="Debug Log">
+        <div id="ksm-debug-bar">
+          <button class="ksm-btn ghost sm" id="ksm-debug-clear" type="button">Clear view</button>
+          <label class="ksm-check"><input type="checkbox" id="ksm-debug-follow" checked /> Auto-scroll</label>
+          <select id="ksm-debug-level" aria-label="Filter log level">
+            <option value="DEBUG">All</option>
+            <option value="INFO">Info+</option>
+            <option value="WARNING">Warnings+</option>
+            <option value="ERROR">Errors</option>
+          </select>
+          <span id="ksm-debug-file"></span>
+        </div>
+        <div id="ksm-debug-log"></div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<div id="ksm-toast-host" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

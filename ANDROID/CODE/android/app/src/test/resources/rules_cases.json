@@ -1,0 +1,3868 @@
+[
+ {
+  "label": "made by TaskOps",
+  "tree": null,
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql": {
+    "title": "Submit lab report",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T06:13:21Z",
+    "expected_at": "2026-11-03T18:29:59Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600001000-gadn": {
+      "at_ms": 1793600001000,
+      "line": "Created."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit lab report",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-02T06:13:21Z",
+      "expected_at": "2026-11-03T18:29:59Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/101": {
+    "title": "No deadline",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-02T06:13:23Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600003000-09jv": {
+      "at_ms": 1793600003000,
+      "line": "Created."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit lab report",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-02T06:13:21Z",
+      "expected_at": "2026-11-03T18:29:59Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt1D72QlB-6MWizFb": {
+    "title": "Padded title",
+    "imp": 3,
+    "urg": 1,
+    "created_at": "2026-11-01T02:30:00Z",
+    "expected_at": "2026-12-01T10:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600005000-5bp1": {
+      "at_ms": 1793600005000,
+      "line": "Created."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit lab report",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-02T06:13:21Z",
+      "expected_at": "2026-11-03T18:29:59Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql": {
+    "title": "Submit lab report",
+    "imp": 3,
+    "urg": 3,
+    "created_at": "2026-11-02T06:13:21Z",
+    "expected_at": "2026-11-03T18:29:59Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600001000-gadn": {
+      "at_ms": 1793600001000,
+      "line": "Created."
+     },
+     "h1793600012000-gadn": {
+      "at_ms": 1793600012000,
+      "line": "Moved to importance 3, urgency 3."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "expected_at": "2026-11-03T18:29:59Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/101": {
+    "title": "No deadline",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-11-02T06:13:23Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600003000-09jv": {
+      "at_ms": 1793600003000,
+      "line": "Created."
+     },
+     "h1793600016000-bp1g": {
+      "at_ms": 1793600016000,
+      "line": "Moved by hand."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "expected_at": "2026-11-03T18:29:59Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 1,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/101": {
+    "title": "No deadline",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-11-02T06:13:23Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600003000-09jv": {
+      "at_ms": 1793600003000,
+      "line": "Created."
+     },
+     "h1793600016000-bp1g": {
+      "at_ms": 1793600016000,
+      "line": "Moved by hand."
+     },
+     "h1793600018000-dns0": {
+      "at_ms": 1793600018000,
+      "line": "Moved to importance 1, urgency 3."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "expected_at": "2026-11-03T18:29:59Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/title": "Submit final lab report",
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/history/h1793600022000-1gad": {
+    "at_ms": 1793600022000,
+    "line": "Renamed."
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "expected_at": "2026-11-03T18:29:59Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/expected_at": "2026-12-01T10:00:00Z"
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/expected_at": null
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/history/h1793600028000-adns": {
+    "at_ms": 1793600028000,
+    "line": "Called the lab."
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/history/h1793600999999-aaaa": {
+    "at_ms": 1793600030000,
+    "line": "Same event."
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600030000,
+        "line": "Same event."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/history/h1793600999999-aaaa": {
+    "at_ms": 1793600032000,
+    "line": "Same event again."
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600032000,
+        "line": "Same event again."
+       }
+      }
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/done": true,
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/done_at": 1793600034000,
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/history/h1793600034000-v5bp": {
+    "at_ms": 1793600034000,
+    "line": "Marked done."
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600032000,
+        "line": "Same event again."
+       },
+       "h1793600034000-v5bp": {
+        "at_ms": 1793600034000,
+        "line": "Marked done."
+       }
+      },
+      "done": true,
+      "done_at": 1793600034000
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/done": false,
+   "ksm/tasks/-P5Pt0Ec-6MWizFbs2Ql/history/h1793600036000-gadn": {
+    "at_ms": 1793600036000,
+    "line": "Reopened."
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600032000,
+        "line": "Same event again."
+       },
+       "h1793600034000-v5bp": {
+        "at_ms": 1793600034000,
+        "line": "Marked done."
+       },
+       "h1793600036000-gadn": {
+        "at_ms": 1793600036000,
+        "line": "Reopened."
+       }
+      },
+      "done": false,
+      "done_at": 1793600034000
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 1,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt1D72QlB-6MWizFb": {
+    "title": "Padded title",
+    "imp": 3,
+    "urg": 3,
+    "created_at": "2026-11-01T02:30:00Z",
+    "expected_at": "2026-12-01T10:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600005000-5bp1": {
+      "at_ms": 1793600005000,
+      "line": "Created."
+     },
+     "auto-24h": {
+      "at_ms": 1793600038000,
+      "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600032000,
+        "line": "Same event again."
+       },
+       "h1793600034000-v5bp": {
+        "at_ms": 1793600034000,
+        "line": "Marked done."
+       },
+       "h1793600036000-gadn": {
+        "at_ms": 1793600036000,
+        "line": "Reopened."
+       }
+      },
+      "done": false,
+      "done_at": 1793600034000
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      }
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       },
+       "auto-24h": {
+        "at_ms": 1793600038000,
+        "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/101/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/101/deleted": true
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600032000,
+        "line": "Same event again."
+       },
+       "h1793600034000-v5bp": {
+        "at_ms": 1793600034000,
+        "line": "Marked done."
+       },
+       "h1793600036000-gadn": {
+        "at_ms": 1793600036000,
+        "line": "Reopened."
+       }
+      },
+      "done": false,
+      "done_at": 1793600034000
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       }
+      },
+      "deleted": true
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       },
+       "auto-24h": {
+        "at_ms": 1793600038000,
+        "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/101/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/101/history/h1793600046000-gadn": {
+    "at_ms": 1793600046000,
+    "line": "note after delete"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600032000,
+        "line": "Same event again."
+       },
+       "h1793600034000-v5bp": {
+        "at_ms": 1793600034000,
+        "line": "Marked done."
+       },
+       "h1793600036000-gadn": {
+        "at_ms": 1793600036000,
+        "line": "Reopened."
+       }
+      },
+      "done": false,
+      "done_at": 1793600034000
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       },
+       "h1793600046000-gadn": {
+        "at_ms": 1793600046000,
+        "line": "note after delete"
+       }
+      },
+      "deleted": true
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       },
+       "auto-24h": {
+        "at_ms": 1793600038000,
+        "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5PtCCF2QlB-6MWizFb": {
+    "title": "Made offline",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-11-02T06:14:10Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600050000-5bp1": {
+      "at_ms": 1793600050000,
+      "line": "Created."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600032000,
+        "line": "Same event again."
+       },
+       "h1793600034000-v5bp": {
+        "at_ms": 1793600034000,
+        "line": "Marked done."
+       },
+       "h1793600036000-gadn": {
+        "at_ms": 1793600036000,
+        "line": "Reopened."
+       }
+      },
+      "done": false,
+      "done_at": 1793600034000
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       },
+       "h1793600046000-gadn": {
+        "at_ms": 1793600046000,
+        "line": "note after delete"
+       }
+      },
+      "deleted": true
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       },
+       "auto-24h": {
+        "at_ms": 1793600038000,
+        "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+       }
+      }
+     },
+     "-P5PtCCF2QlB-6MWizFb": {
+      "title": "Made offline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:14:10Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600050000-5bp1": {
+        "at_ms": 1793600050000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5Pt1D72QlB-6MWizFb/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/-P5Pt1D72QlB-6MWizFb/deleted": true
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "made by TaskOps",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "-P5Pt0Ec-6MWizFbs2Ql": {
+      "title": "Submit final lab report",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:21Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600001000-gadn": {
+        "at_ms": 1793600001000,
+        "line": "Created."
+       },
+       "h1793600012000-gadn": {
+        "at_ms": 1793600012000,
+        "line": "Moved to importance 3, urgency 3."
+       },
+       "h1793600022000-1gad": {
+        "at_ms": 1793600022000,
+        "line": "Renamed."
+       },
+       "h1793600028000-adns": {
+        "at_ms": 1793600028000,
+        "line": "Called the lab."
+       },
+       "h1793600999999-aaaa": {
+        "at_ms": 1793600032000,
+        "line": "Same event again."
+       },
+       "h1793600034000-v5bp": {
+        "at_ms": 1793600034000,
+        "line": "Marked done."
+       },
+       "h1793600036000-gadn": {
+        "at_ms": 1793600036000,
+        "line": "Reopened."
+       }
+      },
+      "done": false,
+      "done_at": 1793600034000
+     },
+     "101": {
+      "title": "No deadline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:13:23Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600003000-09jv": {
+        "at_ms": 1793600003000,
+        "line": "Created."
+       },
+       "h1793600016000-bp1g": {
+        "at_ms": 1793600016000,
+        "line": "Moved by hand."
+       },
+       "h1793600018000-dns0": {
+        "at_ms": 1793600018000,
+        "line": "Moved to importance 1, urgency 3."
+       },
+       "h1793600046000-gadn": {
+        "at_ms": 1793600046000,
+        "line": "note after delete"
+       }
+      },
+      "deleted": true
+     },
+     "-P5Pt1D72QlB-6MWizFb": {
+      "title": "Padded title",
+      "imp": 3,
+      "urg": 3,
+      "created_at": "2026-11-01T02:30:00Z",
+      "expected_at": "2026-12-01T10:00:00Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600005000-5bp1": {
+        "at_ms": 1793600005000,
+        "line": "Created."
+       },
+       "auto-24h": {
+        "at_ms": 1793600038000,
+        "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+       }
+      },
+      "deleted": true
+     },
+     "-P5PtCCF2QlB-6MWizFb": {
+      "title": "Made offline",
+      "imp": 2,
+      "urg": 3,
+      "created_at": "2026-11-02T06:14:10Z",
+      "updated_at": 1793700000000,
+      "history": {
+       "h1793600050000-5bp1": {
+        "at_ms": 1793600050000,
+        "line": "Created."
+       }
+      }
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/-P5PtDf-Fbs2QlB-6MWi": {
+    "title": "After reconnect",
+    "imp": 1,
+    "urg": 2,
+    "created_at": "2026-11-02T06:14:16Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600056000-9jv5": {
+      "at_ms": 1793600056000,
+      "line": "Created."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "lower urgency",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/urg": 1,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/urg"
+ },
+ {
+  "label": "higher urgency",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/urg": 3,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "same urgency",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/urg": 2,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "lower importance",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/imp": 1,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/imp"
+ },
+ {
+  "label": "no server clock",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/title": "x"
+  },
+  "allowed": false,
+  "reason": ".write denied at /ksm/tasks/abc/title"
+ },
+ {
+  "label": "plain number as updated_at",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/title": "x",
+   "ksm/tasks/abc/updated_at": 123
+  },
+  "allowed": false,
+  "reason": ".write denied at /ksm/tasks/abc/title"
+ },
+ {
+  "label": "extra field",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/extra": 1,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/extra"
+ },
+ {
+  "label": "empty title",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/title": "",
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/title"
+ },
+ {
+  "label": "title 500",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "title 501",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/title"
+ },
+ {
+  "label": "title not text",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/title": 5,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/title"
+ },
+ {
+  "label": "importance 4",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/imp": 4,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/imp"
+ },
+ {
+  "label": "importance 2.5",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/imp": 2.5,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/imp"
+ },
+ {
+  "label": "urgency text",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/urg": "3",
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/urg"
+ },
+ {
+  "label": "good history key",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/h1793600000002-zz09": {
+    "at_ms": 6,
+    "line": "x"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "auto history key",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/auto-24h": {
+    "at_ms": 6,
+    "line": "x"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "old history key",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/L001": {
+    "at_ms": 6,
+    "line": "x"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "bad history key",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/x1": {
+    "at_ms": 6,
+    "line": "x"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/history/x1"
+ },
+ {
+  "label": "history key with capital",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/h1793600000002-ZZ09": {
+    "at_ms": 6,
+    "line": "x"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/history/h1793600000002-ZZ09"
+ },
+ {
+  "label": "history line empty",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/auto-1w": {
+    "at_ms": 6,
+    "line": ""
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/history/auto-1w/line"
+ },
+ {
+  "label": "history line 1001",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/auto-1w": {
+    "at_ms": 6,
+    "line": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/history/auto-1w/line"
+ },
+ {
+  "label": "history line 1000",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/auto-1w": {
+    "at_ms": 6,
+    "line": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "history extra child",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/auto-1w": {
+    "at_ms": 6,
+    "line": "x",
+    "who": "me"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/history/auto-1w/who"
+ },
+ {
+  "label": "history at_ms zero",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/auto-1w": {
+    "at_ms": 0,
+    "line": "x"
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/history/auto-1w/at_ms"
+ },
+ {
+  "label": "history missing line",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/history/auto-1w": {
+    "at_ms": 6
+   },
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/history/auto-1w"
+ },
+ {
+  "label": "done true with done_at",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/done": true,
+   "ksm/tasks/abc/done_at": 99,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "done true without done_at",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/done": true,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/done"
+ },
+ {
+  "label": "done false",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/done": false,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "done text",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/done": "yes",
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/done"
+ },
+ {
+  "label": "done_at zero",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/done": true,
+   "ksm/tasks/abc/done_at": 0,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/done_at"
+ },
+ {
+  "label": "delete marker",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/deleted": true,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "delete marker false",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/deleted": false,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/deleted"
+ },
+ {
+  "label": "change a deleted task",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/gone/title": "back",
+   "ksm/tasks/gone/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "undelete",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/gone/deleted": null,
+   "ksm/tasks/gone/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".write denied at /ksm/tasks/gone/deleted"
+ },
+ {
+  "label": "history on deleted task",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/gone/history/auto-24h": {
+    "at_ms": 6,
+    "line": "x"
+   },
+   "ksm/tasks/gone/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "remove whole task",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc": null
+  },
+  "allowed": false,
+  "reason": ".write denied at /ksm/tasks/abc"
+ },
+ {
+  "label": "remove title",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/title": null,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".write denied at /ksm/tasks/abc/title"
+ },
+ {
+  "label": "clear deadline",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/expected_at": null,
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "deadline ok",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/expected_at": "2026-12-01T10:00:00Z",
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "deadline old format",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/expected_at": "2026-12-01 10:00:00",
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/expected_at"
+ },
+ {
+  "label": "created_at bad",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/created_at": "yesterday",
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/created_at"
+ },
+ {
+  "label": "new task ok",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/new1": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "history": {
+     "h1793600000003-abcd": {
+      "at_ms": 7,
+      "line": "Created."
+     }
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "new task with old id",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/101": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "new task id 40",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "new task id 41",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+ },
+ {
+  "label": "new task id with dot",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/a.b": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/a.b"
+ },
+ {
+  "label": "new task missing created_at",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/new2": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": false,
+  "reason": ".write denied at /ksm/tasks/new2"
+ },
+ {
+  "label": "new task missing urg",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/new3": {
+    "title": "N",
+    "imp": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": false,
+  "reason": ".write denied at /ksm/tasks/new3"
+ },
+ {
+  "label": "new task no clock",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/new4": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": 5
+   }
+  },
+  "allowed": false,
+  "reason": ".write denied at /ksm/tasks/new4"
+ },
+ {
+  "label": "new task extra field",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/new5": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "note": "x"
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/new5/note"
+ },
+ {
+  "label": "new task done true no done_at",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/new6": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    },
+    "done": true
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/new6/done"
+ },
+ {
+  "label": "overwrite existing with lower values",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/imp"
+ },
+ {
+  "label": "overwrite existing with higher values",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc": {
+    "title": "N",
+    "imp": 3,
+    "urg": 3,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "two tasks at once",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/abc/urg": 3,
+   "ksm/tasks/new7": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ },
+ {
+  "label": "two tasks, one bad",
+  "tree": {
+   "ksm": {
+    "tasks": {
+     "abc": {
+      "title": "T",
+      "imp": 2,
+      "urg": 2,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "history": {
+       "h1793600000001-aaaa": {
+        "at_ms": 5,
+        "line": "Created."
+       }
+      }
+     },
+     "gone": {
+      "title": "G",
+      "imp": 1,
+      "urg": 1,
+      "created_at": "2026-11-01T00:00:00Z",
+      "updated_at": 5,
+      "deleted": true
+     }
+    }
+   }
+  },
+  "updates": {
+   "ksm/tasks/abc/updated_at": {
+    ".sv": "timestamp"
+   },
+   "ksm/tasks/abc/urg": 1,
+   "ksm/tasks/new8": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": false,
+  "reason": ".validate denied at /ksm/tasks/abc/urg"
+ },
+ {
+  "label": "first task on an empty database",
+  "tree": null,
+  "updates": {
+   "ksm/tasks/first": {
+    "title": "N",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T00:00:00Z",
+    "updated_at": {
+     ".sv": "timestamp"
+    }
+   }
+  },
+  "allowed": true,
+  "reason": ""
+ }
+]

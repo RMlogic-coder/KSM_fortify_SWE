@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="ksmBgPage" format="color" />
+    <attr name="ksmBgPanel" format="color" />
+    <attr name="ksmBgPanel2" format="color" />
+    <attr name="ksmBorder" format="color" />
+    <attr name="ksmAccent" format="color" />
+    <attr name="ksmAccentBright" format="color" />
+    <attr name="ksmText1" format="color" />
+    <attr name="ksmText2" format="color" />
+    <attr name="ksmAccentText" format="color" />
+    <attr name="ksmGood" format="color" />
+</resources>

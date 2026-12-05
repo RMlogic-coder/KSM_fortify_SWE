@@ -1,0 +1,466 @@
+{
+ "plan_version": 1,
+ "made": "2026-11-09",
+ "source": "Firebase console export uploaded 2026-11-09, 28 tasks",
+ "how_to_edit": "Change action (migrate | skip | drop | leave | decide), done_at (UTC text, or write local text as YYYY-MM-DD HH:MM and the tool converts), done_src (owner | deleted_at | due | guess), rating (1 to 5 or null), note (up to 500 characters), copy_history (true|false), cell ('last_known' or [imp, urg]). 'decide' blocks the apply step until you change it.",
+ "tasks": [
+  {
+   "id": "101",
+   "title_hint": "Study plan for mid-sem maths, vec…",
+   "state": "deleted",
+   "created": "2026-03-16T12:02:12Z",
+   "deadline": "2026-03-29T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-03-29T18:29:59Z",
+   "done_src": "due",
+   "why": "Deleted before the migration: the real date is lost (updated_at is the migration time). Default = the deadline; replace with the date you remember.",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "103",
+   "title_hint": "Freshers' Party on 21st March",
+   "state": "deleted",
+   "created": "2026-03-16T12:06:13Z",
+   "deadline": "2026-03-21T16:30:00Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-03-21T16:30:00Z",
+   "done_src": "due",
+   "why": "Deleted before the migration: the real date is lost (updated_at is the migration time). Default = the deadline; replace with the date you remember.",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "104",
+   "title_hint": "Complete Object-Oriented Programm…",
+   "state": "deleted",
+   "created": "2026-03-16T13:43:18Z",
+   "deadline": "2026-03-26T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-03-26T18:29:59Z",
+   "done_src": "due",
+   "why": "Deleted before the migration: the real date is lost (updated_at is the migration time). Default = the deadline; replace with the date you remember.",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "105",
+   "title_hint": "Practice Object-Oriented Programm…",
+   "state": "deleted",
+   "created": "2026-03-16T13:45:24Z",
+   "deadline": "2026-03-20T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-03-20T18:29:59Z",
+   "done_src": "due",
+   "why": "Deleted before the migration: the real date is lost (updated_at is the migration time). Default = the deadline; replace with the date you remember.",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "106",
+   "title_hint": "Develop a working prototype for I…",
+   "state": "deleted",
+   "created": "2026-03-16T13:47:39Z",
+   "deadline": "2026-03-23T18:29:59Z",
+   "last_cell": [
+    2,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-11-03T07:59:39Z",
+   "done_src": "deleted_at",
+   "why": "Deleted after the 2026-11-02 migration: updated_at is the real deletion time (approx. completion time).",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "107",
+   "title_hint": "Daily 30-minute gym session",
+   "state": "active",
+   "created": "2026-03-16T13:50:30Z",
+   "deadline": "2026-03-17T13:15:00Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "old-active",
+   "action": "decide",
+   "why": "Still active but overdue since March; you decide: done (give a date), delete, or leave."
+  },
+  {
+   "id": "108",
+   "title_hint": "Review Eishenhover Matrix project…",
+   "state": "active",
+   "created": "2026-03-16T13:52:56Z",
+   "deadline": "2026-03-18T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "old-active",
+   "action": "decide",
+   "why": "Still active but overdue since March; you decide: done (give a date), delete, or leave."
+  },
+  {
+   "id": "109",
+   "title_hint": "Research paper discussion",
+   "state": "active",
+   "created": "2026-03-16T13:55:19Z",
+   "deadline": "2026-03-19T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "old-active",
+   "action": "decide",
+   "why": "Still active but overdue since March; you decide: done (give a date), delete, or leave."
+  },
+  {
+   "id": "110",
+   "title_hint": "Study for mid-sem exam discrete s…",
+   "state": "deleted",
+   "created": "2026-03-16T13:56:44Z",
+   "deadline": "2026-03-25T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-03-25T18:29:59Z",
+   "done_src": "due",
+   "why": "Deleted before the migration: the real date is lost (updated_at is the migration time). Default = the deadline; replace with the date you remember.",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "111",
+   "title_hint": "Statement of HDFC Bank NIT",
+   "state": "deleted",
+   "created": "2026-03-16T13:57:56Z",
+   "deadline": "2026-03-16T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-11-03T08:07:14Z",
+   "done_src": "deleted_at",
+   "why": "Deleted after the 2026-11-02 migration: updated_at is the real deletion time (approx. completion time).",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "115",
+   "title_hint": "Prepare for Deep Labs AI/ML after…",
+   "state": "deleted",
+   "created": "2026-03-17T13:52:10Z",
+   "deadline": "2026-08-05T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-11-03T08:07:07Z",
+   "done_src": "deleted_at",
+   "why": "Deleted after the 2026-11-02 migration: updated_at is the real deletion time (approx. completion time).",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "116",
+   "title_hint": "Buy a scientific calculator today",
+   "state": "deleted",
+   "created": "2026-03-20T13:34:33Z",
+   "deadline": "2026-03-20T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-11-03T08:00:10Z",
+   "done_src": "deleted_at",
+   "why": "Deleted after the 2026-11-02 migration: updated_at is the real deletion time (approx. completion time).",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "13",
+   "title_hint": "varad",
+   "state": "deleted",
+   "created": "2026-08-25T10:13:55Z",
+   "deadline": "2026-08-25T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "test",
+   "action": "skip",
+   "why": "Test task (test titles). Stays deleted."
+  },
+  {
+   "id": "14",
+   "title_hint": "varade",
+   "state": "deleted",
+   "created": "2026-08-25T10:14:23Z",
+   "deadline": "2026-08-25T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "test",
+   "action": "skip",
+   "why": "Test task (test titles). Stays deleted."
+  },
+  {
+   "id": "102",
+   "title_hint": "(deleted task)",
+   "state": "deleted",
+   "created": "2026-10-31T13:20:28Z",
+   "deadline": null,
+   "last_cell": [
+    1,
+    1
+   ],
+   "group": "placeholder",
+   "action": "drop",
+   "why": "Empty stub (title was lost before the 6B-3 migration). Nothing to migrate."
+  },
+  {
+   "id": "117",
+   "title_hint": "(deleted task)",
+   "state": "deleted",
+   "created": "2026-11-01T06:55:49Z",
+   "deadline": null,
+   "last_cell": [
+    1,
+    1
+   ],
+   "group": "placeholder",
+   "action": "drop",
+   "why": "Empty stub (title was lost before the 6B-3 migration). Nothing to migrate."
+  },
+  {
+   "id": "-P5QFnT5Lp1KxSp6t4LI",
+   "title_hint": "ESC TEST 24h",
+   "state": "deleted",
+   "created": "2026-11-02T07:57:16Z",
+   "deadline": "2026-11-02T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "test",
+   "action": "skip",
+   "why": "Test task (test titles). Stays deleted."
+  },
+  {
+   "id": "-P5QGQLSVnXyUQU6tw_g",
+   "title_hint": "ESC TEST warp",
+   "state": "deleted",
+   "created": "2026-11-02T07:59:59Z",
+   "deadline": "2026-11-22T18:29:59Z",
+   "last_cell": [
+    3,
+    1
+   ],
+   "group": "test",
+   "action": "skip",
+   "why": "Test task (test titles). Stays deleted."
+  },
+  {
+   "id": "-P5VPaYqf-wkfdx_km8q",
+   "title_hint": "CA quiz tomorrow",
+   "state": "deleted",
+   "created": "2026-11-03T07:58:10Z",
+   "deadline": "2026-11-04T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-11-05T08:56:28Z",
+   "done_src": "deleted_at",
+   "why": "Deleted after the 2026-11-02 migration: updated_at is the real deletion time (approx. completion time).",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "-P5VPkMWc39Vhk3ZaeaK",
+   "title_hint": "Book Tatkal train ticket for Diwa…",
+   "state": "deleted",
+   "created": "2026-11-03T07:58:50Z",
+   "deadline": "2026-11-04T18:29:59Z",
+   "last_cell": [
+    2,
+    3
+   ],
+   "group": "real-deleted",
+   "action": "migrate",
+   "done_at": "2026-11-03T18:09:41Z",
+   "done_src": "deleted_at",
+   "why": "Deleted after the 2026-11-02 migration: updated_at is the real deletion time (approx. completion time).",
+   "rating": null,
+   "note": "",
+   "copy_history": true,
+   "cell": "last_known"
+  },
+  {
+   "id": "-P5VRYngcTsvTlG_q9LB",
+   "title_hint": "Post music‑technology project on…",
+   "state": "active",
+   "created": "2026-11-03T08:06:43Z",
+   "deadline": "2026-11-08T03:30:00Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "recent-active",
+   "action": "leave",
+   "why": "Recent task, still in use. Not part of the migration."
+  },
+  {
+   "id": "-P5Xao369zFIeoD4_bGN",
+   "title_hint": "Send official leave request & mes…",
+   "state": "active",
+   "created": "2026-11-03T18:10:46Z",
+   "deadline": "2026-11-04T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "recent-active",
+   "action": "leave",
+   "why": "Recent task, still in use. Not part of the migration."
+  },
+  {
+   "id": "-P5XaxBeLuOhmHVpSmaR",
+   "title_hint": "Update LinkedIn profile",
+   "state": "active",
+   "created": "2026-11-03T18:11:23Z",
+   "deadline": "2026-11-09T18:29:59Z",
+   "last_cell": [
+    3,
+    2
+   ],
+   "group": "recent-active",
+   "action": "leave",
+   "why": "Recent task, still in use. Not part of the migration."
+  },
+  {
+   "id": "-P5eugkcilMq390soW9N",
+   "title_hint": "test 1",
+   "state": "deleted",
+   "created": "2026-11-05T08:54:36Z",
+   "deadline": "2026-11-25T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "test",
+   "action": "skip",
+   "why": "Test task (test titles). Stays deleted."
+  },
+  {
+   "id": "-P5eutt8SCoyY3ZalG_z",
+   "title_hint": "Test 2",
+   "state": "deleted",
+   "created": "2026-11-05T08:55:30Z",
+   "deadline": "2026-11-30T18:29:59Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "test",
+   "action": "skip",
+   "why": "Test task (test titles). Stays deleted."
+  },
+  {
+   "id": "-P5rqNBdZyDtNz4h2n3u",
+   "title_hint": "Practice the Ekdantay song on pia…",
+   "state": "active",
+   "created": "2026-11-07T21:10:47Z",
+   "deadline": "2026-11-09T14:30:00Z",
+   "last_cell": [
+    2,
+    3
+   ],
+   "group": "recent-active",
+   "action": "leave",
+   "why": "Recent task, still in use. Not part of the migration."
+  },
+  {
+   "id": "-P5rrOVAYey00mW0X6Vv",
+   "title_hint": "Prepare for DBMS viva (complete b…",
+   "state": "active",
+   "created": "2026-11-07T21:15:15Z",
+   "deadline": "2026-11-09T14:30:00Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "recent-active",
+   "action": "leave",
+   "why": "Recent task, still in use. Not part of the migration."
+  },
+  {
+   "id": "-P5rs8TftpPHBZswQ7mU",
+   "title_hint": "Submit lab record",
+   "state": "active",
+   "created": "2026-11-07T21:18:31Z",
+   "deadline": "2026-11-10T11:30:00Z",
+   "last_cell": [
+    3,
+    3
+   ],
+   "group": "recent-active",
+   "action": "leave",
+   "why": "Recent task, still in use. Not part of the migration."
+  }
+ ]
+}

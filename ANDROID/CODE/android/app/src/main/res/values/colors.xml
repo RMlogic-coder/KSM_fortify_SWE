@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ksm_launcher_bg">#050D1A</color>
+    <color name="ksm_bad">#FF4D4D</color>
+    <color name="ksm_warn">#FFA500</color>
+
+    <!-- SCI-FI -->
+    <color name="scifi_bg_page">#050D1A</color>
+    <color name="scifi_bg_panel">#081420</color>
+    <color name="scifi_bg_panel2">#06181F</color>
+    <color name="scifi_border">#123047</color>
+    <color name="scifi_accent">#1FA8D6</color>
+    <color name="scifi_accent_bright">#3FD6FF</color>
+    <color name="scifi_text1">#CFE6F7</color>
+    <color name="scifi_text2">#8FB8D9</color>
+    <color name="scifi_accent_text">#031420</color>
+    <color name="scifi_good">#3DDC84</color>
+
+    <!-- SAFFRON -->
+    <color name="saffron_bg_page">#1A0F08</color>
+    <color name="saffron_bg_panel">#2A180D</color>
+    <color name="saffron_bg_panel2">#241207</color>
+    <color name="saffron_border">#4A2A12</color>
+    <color name="saffron_accent">#E8871A</color>
+    <color name="saffron_accent_bright">#FFB84D</color>
+    <color name="saffron_text1">#F5E6D3</color>
+    <color name="saffron_text2">#C9A876</color>
+    <color name="saffron_accent_text">#2A1400</color>
+    <color name="saffron_good">#7BC96F</color>
+
+    <!-- SLATE (light) -->
+    <color name="slate_bg_page">#F4F5F7</color>
+    <color name="slate_bg_panel">#FFFFFF</color>
+    <color name="slate_bg_panel2">#EEF0F3</color>
+    <color name="slate_border">#DDE1E7</color>
+    <color name="slate_accent">#3B6FE0</color>
+    <color name="slate_accent_bright">#2F5CC4</color>
+    <color name="slate_text1">#1F2430</color>
+    <color name="slate_text2">#6B7280</color>
+    <color name="slate_accent_text">#FFFFFF</color>
+    <color name="slate_good">#1E9E58</color>
+
+    <!-- FOREST -->
+    <color name="forest_bg_page">#0A1410</color>
+    <color name="forest_bg_panel">#10201A</color>
+    <color name="forest_bg_panel2">#0D1B16</color>
+    <color name="forest_border">#1E3A2E</color>
+    <color name="forest_accent">#2BB87F</color>
+    <color name="forest_accent_bright">#6EE7B7</color>
+    <color name="forest_text1">#D9F2E6</color>
+    <color name="forest_text2">#89AB9C</color>
+    <color name="forest_accent_text">#06120D</color>
+    <color name="forest_good">#6EE7B7</color>
+</resources>

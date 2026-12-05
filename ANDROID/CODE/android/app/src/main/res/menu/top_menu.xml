@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_theme" android:icon="@drawable/ic_palette"
+        android:title="@string/menu_theme" app:showAsAction="always" />
+    <item android:id="@+id/action_debug" android:icon="@drawable/ic_bug"
+        android:title="@string/title_debug" app:showAsAction="always" />
+    <item android:id="@+id/action_settings" android:icon="@drawable/ic_settings"
+        android:title="@string/title_settings" app:showAsAction="always" />
+    <item android:id="@+id/action_prompts" android:icon="@drawable/ic_prompts"
+        android:title="@string/tab_prompts" app:showAsAction="never" />
+</menu>

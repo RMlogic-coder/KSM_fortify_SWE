@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/ksmBgPage">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            style="@style/KSM.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MOBILE SYNC" />
+
+        <TextView
+            android:id="@+id/syncState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_panel"
+            android:padding="12dp"
+            android:textColor="?attr/ksmText1"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/syncLast"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="?attr/ksmText1"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/syncNow"
+                style="?attr/materialButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SYNC NOW" />
+
+            <Button
+                android:id="@+id/syncExport"
+                style="@style/Widget.KSM.Button.Outline"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="EXPORT CLOUD DATA" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/syncMsg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="?attr/ksmText1"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Tasks are always kept online. The Spark plan has no automatic backups, so EXPORT CLOUD DATA saves a file of everything kept online (API keys are removed). It only reads; it sends nothing."
+            android:textColor="?attr/ksmText1"
+            android:textSize="11sp" />
+
+        <TextView
+            style="@style/KSM.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="EVENT LOG" />
+
+        <TextView
+            android:id="@+id/syncEvents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_panel"
+            android:fontFamily="monospace"
+            android:padding="8dp"
+            android:textColor="?attr/ksmText1"
+            android:textIsSelectable="true"
+            android:textSize="10sp" />
+
+        <TextView
+            style="@style/KSM.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="FIREBASE CONNECTION" />
+
+        <TextView
+            android:id="@+id/syncConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_panel"
+            android:padding="12dp"
+            android:textColor="?attr/ksmText1"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/syncUser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_panel"
+            android:padding="12dp"
+            android:textColor="?attr/ksmText1"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/syncLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_panel"
+            android:padding="12dp"
+            android:textColor="?attr/ksmText1"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/syncSignIn"
+                style="?attr/materialButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Sign in" />
+
+            <Button
+                android:id="@+id/syncSignOut"
+                style="@style/Widget.KSM.Button.Outline"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Sign out" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/syncTest"
+            style="?attr/materialButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Test connection" />
+
+        <TextView
+            android:id="@+id/syncResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="monospace"
+            android:textColor="?attr/ksmText1"
+            android:textIsSelectable="true"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

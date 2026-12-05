@@ -1,0 +1,18 @@
+{
+  "vector_set": "trigger_phrase",
+  "feature": "F008",
+  "version": 1,
+  "contract_status": "proposed",
+  "about": "Does an AI chat reply contain the task trigger phrase 'task addtion initiated' (misspelled on purpose)? 'expect' is what the CONTRACT says. A platform that differs on purpose lists the case under known_divergence with the KD id from CONTRACT/KNOWN_DIVERGENCES.md. contract_status 'proposed' = the owner has not decided whether the odd-space tolerance becomes the rule for every platform (KD-001).",
+  "cases": [
+    {"id": "t01", "reply": "Sure. task addtion initiated", "expect": true},
+    {"id": "t02", "reply": "TASK ADDTION INITIATED", "expect": true, "note": "case-insensitive"},
+    {"id": "t03", "reply": "Okay, I will add it. Task addtion initiated. Anything else?", "expect": true},
+    {"id": "t04", "reply": "task addition initiated", "expect": false, "note": "the correctly spelled phrase is NOT the trigger"},
+    {"id": "t05", "reply": "nothing to add", "expect": false},
+    {"id": "t06", "reply": "", "expect": false},
+    {"id": "t07", "reply": "ok. task\u00a0addtion\u00a0initiated.", "expect": true, "note": "non-breaking spaces", "known_divergence": {"py": "KD-001"}},
+    {"id": "t08", "reply": "**Task\u202faddtion  initiated**", "expect": true, "note": "narrow no-break space and a double space", "known_divergence": {"py": "KD-001"}},
+    {"id": "t09", "reply": "task addtion\ninitiated", "expect": true, "note": "line break between words", "known_divergence": {"py": "KD-001"}}
+  ]
+}

@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: ksm-fortify
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-cloud.txt
+    startCommand: python main.py --web
+    healthCheckPath: /healthz
+    envVars:
+      - key: KSM_ACCESS_PASSWORD
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ENABLE_FIREBASE
+        value: "true"
+      - key: FIREBASE_DATABASE_URL
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false

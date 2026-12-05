@@ -1,0 +1,10 @@
+# Files the secret scan skips because they hold obviously FAKE test keys. One path per line (relative to ANDROID/), reason after '#'.
+# Add a file here only after checking the match is a dummy value. Never allow a real key. (Checked 2026-11-08.)
+CODE/android/app/src/test/resources/prompt_cases.json                         # dummy gsk_aaaa / AIzaBBBB strings to test redaction
+CODE/android/app/src/test/java/com/ksm/central/v2/core/FirebaseSetupTest.java # AIzaOLDOLD / AIzaNEWNEW placeholders, project "task-manager-x"
+CODE/android/app/src/test/java/com/ksm/central/v2/core/SettingsRepositoryTest.java # dummy gsk_abcdefghijklmnop1234
+CODE/android/app/src/test/java/com/ksm/central/v2/core/ConfigSyncTest.java    # dummy gsk_abcdef... / gsk_zzzz keys to test redaction
+CODE/android/app/src/test/java/com/ksm/central/v2/core/ChatSyncTest.java      # dummy gsk_Qw1Er2... keys to test redaction
+CODE/android/app/src/test/java/com/ksm/central/v2/core/PromptEditTest.java    # dummy gsk_abcdef... key in a prompt edit
+CODE/android/app/src/test/java/com/ksm/central/v2/core/AuditTest.java         # dummy AIzaSyA1b2C3... key
+CODE/android/app/src/test/java/com/ksm/central/v2/core/MiscCoreTest.java      # dummy api_key=abcdefgh12345 and gsk_abcdef... for LogScrubber

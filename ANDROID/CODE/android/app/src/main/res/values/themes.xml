@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.KSM.SciFi" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="ksmBgPage">@color/scifi_bg_page</item>
+        <item name="ksmBgPanel">@color/scifi_bg_panel</item>
+        <item name="ksmBgPanel2">@color/scifi_bg_panel2</item>
+        <item name="ksmBorder">@color/scifi_border</item>
+        <item name="ksmAccent">@color/scifi_accent</item>
+        <item name="ksmAccentBright">@color/scifi_accent_bright</item>
+        <item name="ksmText1">@color/scifi_text1</item>
+        <item name="ksmText2">@color/scifi_text2</item>
+        <item name="ksmAccentText">@color/scifi_accent_text</item>
+        <item name="ksmGood">@color/scifi_good</item>
+        <item name="colorPrimary">@color/scifi_accent</item>
+        <item name="colorPrimaryVariant">@color/scifi_accent_bright</item>
+        <item name="colorOnPrimary">@color/scifi_accent_text</item>
+        <item name="colorSecondary">@color/scifi_accent_bright</item>
+        <item name="colorOnSecondary">@color/scifi_accent_text</item>
+        <item name="colorSurface">@color/scifi_bg_panel</item>
+        <item name="colorOnSurface">@color/scifi_text1</item>
+        <item name="colorOnBackground">@color/scifi_text1</item>
+        <item name="android:colorBackground">@color/scifi_bg_page</item>
+        <item name="android:windowBackground">@color/scifi_bg_page</item>
+        <item name="android:textColorPrimary">@color/scifi_text1</item>
+        <item name="android:textColorSecondary">@color/scifi_text2</item>
+        <item name="android:textColorHint">@color/scifi_text2</item>
+        <item name="android:statusBarColor">@color/scifi_bg_panel</item>
+        <item name="android:navigationBarColor">@color/scifi_bg_panel</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorControlNormal">@color/scifi_text2</item>
+        <item name="colorControlActivated">@color/scifi_accent_bright</item>
+        <item name="colorControlHighlight">@color/scifi_border</item>
+        <item name="materialButtonStyle">@style/Widget.KSM.Button</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.KSM.TextButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.KSM.TextButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.KSM.TextButton</item>
+    </style>
+
+    <style name="Theme.KSM.Saffron" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="ksmBgPage">@color/saffron_bg_page</item>
+        <item name="ksmBgPanel">@color/saffron_bg_panel</item>
+        <item name="ksmBgPanel2">@color/saffron_bg_panel2</item>
+        <item name="ksmBorder">@color/saffron_border</item>
+        <item name="ksmAccent">@color/saffron_accent</item>
+        <item name="ksmAccentBright">@color/saffron_accent_bright</item>
+        <item name="ksmText1">@color/saffron_text1</item>
+        <item name="ksmText2">@color/saffron_text2</item>
+        <item name="ksmAccentText">@color/saffron_accent_text</item>
+        <item name="ksmGood">@color/saffron_good</item>
+        <item name="colorPrimary">@color/saffron_accent</item>
+        <item name="colorPrimaryVariant">@color/saffron_accent_bright</item>
+        <item name="colorOnPrimary">@color/saffron_accent_text</item>
+        <item name="colorSecondary">@color/saffron_accent_bright</item>
+        <item name="colorOnSecondary">@color/saffron_accent_text</item>
+        <item name="colorSurface">@color/saffron_bg_panel</item>
+        <item name="colorOnSurface">@color/saffron_text1</item>
+        <item name="colorOnBackground">@color/saffron_text1</item>
+        <item name="android:colorBackground">@color/saffron_bg_page</item>
+        <item name="android:windowBackground">@color/saffron_bg_page</item>
+        <item name="android:textColorPrimary">@color/saffron_text1</item>
+        <item name="android:textColorSecondary">@color/saffron_text2</item>
+        <item name="android:textColorHint">@color/saffron_text2</item>
+        <item name="android:statusBarColor">@color/saffron_bg_panel</item>
+        <item name="android:navigationBarColor">@color/saffron_bg_panel</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorControlNormal">@color/saffron_text2</item>
+        <item name="colorControlActivated">@color/saffron_accent_bright</item>
+        <item name="colorControlHighlight">@color/saffron_border</item>
+        <item name="materialButtonStyle">@style/Widget.KSM.Button</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.KSM.TextButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.KSM.TextButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.KSM.TextButton</item>
+    </style>
+
+    <style name="Theme.KSM.Slate" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="ksmBgPage">@color/slate_bg_page</item>
+        <item name="ksmBgPanel">@color/slate_bg_panel</item>
+        <item name="ksmBgPanel2">@color/slate_bg_panel2</item>
+        <item name="ksmBorder">@color/slate_border</item>
+        <item name="ksmAccent">@color/slate_accent</item>
+        <item name="ksmAccentBright">@color/slate_accent_bright</item>
+        <item name="ksmText1">@color/slate_text1</item>
+        <item name="ksmText2">@color/slate_text2</item>
+        <item name="ksmAccentText">@color/slate_accent_text</item>
+        <item name="ksmGood">@color/slate_good</item>
+        <item name="colorPrimary">@color/slate_accent</item>
+        <item name="colorPrimaryVariant">@color/slate_accent_bright</item>
+        <item name="colorOnPrimary">@color/slate_accent_text</item>
+        <item name="colorSecondary">@color/slate_accent_bright</item>
+        <item name="colorOnSecondary">@color/slate_accent_text</item>
+        <item name="colorSurface">@color/slate_bg_panel</item>
+        <item name="colorOnSurface">@color/slate_text1</item>
+        <item name="colorOnBackground">@color/slate_text1</item>
+        <item name="android:colorBackground">@color/slate_bg_page</item>
+        <item name="android:windowBackground">@color/slate_bg_page</item>
+        <item name="android:textColorPrimary">@color/slate_text1</item>
+        <item name="android:textColorSecondary">@color/slate_text2</item>
+        <item name="android:textColorHint">@color/slate_text2</item>
+        <item name="android:statusBarColor">@color/slate_bg_panel</item>
+        <item name="android:navigationBarColor">@color/slate_bg_panel</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorControlNormal">@color/slate_text2</item>
+        <item name="colorControlActivated">@color/slate_accent_bright</item>
+        <item name="colorControlHighlight">@color/slate_border</item>
+        <item name="materialButtonStyle">@style/Widget.KSM.Button</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.KSM.TextButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.KSM.TextButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.KSM.TextButton</item>
+    </style>
+
+    <style name="Theme.KSM.Forest" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="ksmBgPage">@color/forest_bg_page</item>
+        <item name="ksmBgPanel">@color/forest_bg_panel</item>
+        <item name="ksmBgPanel2">@color/forest_bg_panel2</item>
+        <item name="ksmBorder">@color/forest_border</item>
+        <item name="ksmAccent">@color/forest_accent</item>
+        <item name="ksmAccentBright">@color/forest_accent_bright</item>
+        <item name="ksmText1">@color/forest_text1</item>
+        <item name="ksmText2">@color/forest_text2</item>
+        <item name="ksmAccentText">@color/forest_accent_text</item>
+        <item name="ksmGood">@color/forest_good</item>
+        <item name="colorPrimary">@color/forest_accent</item>
+        <item name="colorPrimaryVariant">@color/forest_accent_bright</item>
+        <item name="colorOnPrimary">@color/forest_accent_text</item>
+        <item name="colorSecondary">@color/forest_accent_bright</item>
+        <item name="colorOnSecondary">@color/forest_accent_text</item>
+        <item name="colorSurface">@color/forest_bg_panel</item>
+        <item name="colorOnSurface">@color/forest_text1</item>
+        <item name="colorOnBackground">@color/forest_text1</item>
+        <item name="android:colorBackground">@color/forest_bg_page</item>
+        <item name="android:windowBackground">@color/forest_bg_page</item>
+        <item name="android:textColorPrimary">@color/forest_text1</item>
+        <item name="android:textColorSecondary">@color/forest_text2</item>
+        <item name="android:textColorHint">@color/forest_text2</item>
+        <item name="android:statusBarColor">@color/forest_bg_panel</item>
+        <item name="android:navigationBarColor">@color/forest_bg_panel</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorControlNormal">@color/forest_text2</item>
+        <item name="colorControlActivated">@color/forest_accent_bright</item>
+        <item name="colorControlHighlight">@color/forest_border</item>
+        <item name="materialButtonStyle">@style/Widget.KSM.Button</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.KSM.TextButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.KSM.TextButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.KSM.TextButton</item>
+    </style>
+
+    <style name="Widget.KSM.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">?attr/ksmAccent</item>
+        <item name="android:textColor">?attr/ksmAccentText</item>
+        <item name="cornerRadius">6dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">40dp</item>
+    </style>
+
+    <style name="Widget.KSM.Button.Outline" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">?attr/ksmBorder</item>
+        <item name="android:textColor">?attr/ksmAccentBright</item>
+        <item name="cornerRadius">6dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">40dp</item>
+    </style>
+
+    <style name="Widget.KSM.TextButton" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">?attr/ksmAccentBright</item>
+    </style>
+
+    <style name="KSM.Label" parent="">
+        <item name="android:textColor">?attr/ksmText2</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <style name="KSM.Title" parent="">
+        <item name="android:textColor">?attr/ksmAccentBright</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <style name="KSM.Body" parent="">
+        <item name="android:textColor">?attr/ksmText1</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="KSM.Input" parent="Widget.AppCompat.EditText">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:textColor">?attr/ksmText1</item>
+        <item name="android:textColorHint">?attr/ksmText2</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:padding">10dp</item>
+    </style>
+</resources>

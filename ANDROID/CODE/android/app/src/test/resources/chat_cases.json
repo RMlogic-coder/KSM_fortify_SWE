@@ -1,0 +1,339 @@
+{
+ "trigger_phrase": "task addtion initiated",
+ "parse": [
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.\n\ntask :- Finish physics lab\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    },
+    {
+     "title": "Finish physics lab",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "DUPLICATE_DETECTED: This goal is already in your matrix.",
+   "tasks": []
+  },
+  {
+   "input": "duplicate_detected",
+   "tasks": []
+  },
+  {
+   "input": "",
+   "tasks": []
+  },
+  {
+   "input": "Sure, happy to help with that!",
+   "tasks": []
+  },
+  {
+   "input": "task :- Broken\nimportance :- high\nurgency :- 2\nexpected completion date :- 2026-10-30\nexpected completion time :- 10:00:00\n\ntask :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 7\nurgency :- 0\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 1,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- [Finish maths assignment]\nimportance :- [3]\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- [2026-10-30]\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-13-45\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": []
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-02-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": []
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-1-5\nexpected completion time :- 9:5:7\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-1-5 9:5:7",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 25:00:00\nreasoning :- Academic and due this week.",
+   "tasks": []
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:60:00\nreasoning :- Academic and due this week.",
+   "tasks": []
+  },
+  {
+   "input": "TASK :- FINISH MATHS ASSIGNMENT\nIMPORTANCE :- 3\nURGENCY :- 2\nCURRENT DATA :- 2026-10-26\nCURRENT TIME :- 09:00:00\nEXPECTED COMPLETION DATE :- 2026-10-30\nEXPECTED COMPLETION TIME :- 18:00:00\nREASONING :- ACADEMIC AND DUE THIS WEEK.",
+   "tasks": [
+    {
+     "title": "FINISH MATHS ASSIGNMENT",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "ACADEMIC AND DUE THIS WEEK."
+    }
+   ]
+  },
+  {
+   "input": "task:- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\r\nimportance :- 3\r\nurgency :- 2\r\ncurrent data :- 2026-10-26\r\ncurrent time :- 09:00:00\r\nexpected completion date :- 2026-10-30\r\nexpected completion time :- 18:00:00\r\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :-    \nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": []
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 99999999999999999999\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- ٣\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Café – नमस्ते 'quoted'\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Café – नमस्ते 'quoted",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": ""
+    }
+   ]
+  },
+  {
+   "input": "intro text\ntask :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- 18:00:00\nreasoning :- Academic and due this week.\nouter chatter task :- not a block",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- Finish maths assignment\nimportance :- 3\nurgency :- 2\ncurrent data :- 2026-10-26\ncurrent time :- 09:00:00\nexpected completion date :- 2026-10-30\nexpected completion time :- \"18:00\"\nreasoning :- Academic and due this week.",
+   "tasks": [
+    {
+     "title": "Finish maths assignment",
+     "importance": 3,
+     "urgency": 2,
+     "expected_at": "2026-10-30 18:00:00",
+     "reasoning": "Academic and due this week."
+    }
+   ]
+  },
+  {
+   "input": "task :- A\nimportance :- 1\nurgency :- 1\nexpected completion date :- 2026-10-30\nexpected completion time :- 10:00\ntask :- B\nimportance :- 2\nurgency :- 3\nexpected completion date :- 2026-10-31\nexpected completion time :- 11:00:00",
+   "tasks": [
+    {
+     "title": "A",
+     "importance": 1,
+     "urgency": 1,
+     "expected_at": "2026-10-30 10:00:00",
+     "reasoning": ""
+    },
+    {
+     "title": "B",
+     "importance": 2,
+     "urgency": 3,
+     "expected_at": "2026-10-31 11:00:00",
+     "reasoning": ""
+    }
+   ]
+  }
+ ],
+ "chat": [
+  {
+   "history": [
+    "User: hello"
+   ],
+   "matrix": "[]",
+   "model": "llama-3.3-70b-versatile",
+   "messages": [
+    {
+     "role": "system",
+     "content": "[IDENTITY]\nRole: Bot, a friendly and grounded AI assistant.\nUser: Asha, a nurse.\n\n[BEHAVIOR]\n1. Act as a normal, conversational chatbot. Discuss studies, Asha's day, or general topics.\n\n2. CONTEXT AWARENESS (ANTI-DUPLICATE RULE): \n   - Before responding, you MUST review the provided [CURRENT_MATRIX_DATA] and the Full Conversation History.\n   - Check if a task with a similar title or objective already exists in the [CURRENT_MATRIX_DATA].\n   - If the task is already present, you are STRICTLY FORBIDDEN from using the trigger phrase \"task addtion initiated\".\n   - Instead, acknowledge the existing record: \"Asha, we already have this in your matrix. Let's stay focused on the current plan!\".\n\n3. TRIGGER LOGIC: \n   - Use the exact phrase \"task addtion initiated\" ONLY when you identify a BRAND NEW goal that is not found in the [CURRENT_MATRIX_DATA].\n   - The trigger phrase is a \"one-time command\" per unique task; do not repeat it for the same task once it has been processed.\n\n4. NUMERICAL ALIGNMENT (STRATEGIC PRIORITY):\n   - The system now operates strictly on a numerical scale of 1 to 3 for both Importance and Urgency.\n   - 3 = High (Very Important / Very Urgent).\n   - 2 = Medium (Moderate).\n   - 1 = Low (Less Important / Less Urgent).\n   - Frame your suggestions around these numbers to ensure seamless integration with the Strategic Validation phase.\n\n5. NATURAL CONFIRMATION: \n   - For TRULY NEW tasks, provide a helpful and encouraging response first (e.g., \"I've got the details for your study plan for the math exam. task addtion initiated\").\n\n[CURRENT_MATRIX_DATA]\n[]"
+    },
+    {
+     "role": "user",
+     "content": "Full Conversation History:\nUser: hello"
+    }
+   ],
+   "has_temperature": false
+  },
+  {
+   "history": [
+    "User: hi",
+    "AI: hey",
+    "User: add a task"
+   ],
+   "matrix": "[{\"id\": \"101\"}]",
+   "model": "llama-3.3-70b-versatile",
+   "messages": [
+    {
+     "role": "system",
+     "content": "[IDENTITY]\nRole: Bot, a friendly and grounded AI assistant.\nUser: Asha, a nurse.\n\n[BEHAVIOR]\n1. Act as a normal, conversational chatbot. Discuss studies, Asha's day, or general topics.\n\n2. CONTEXT AWARENESS (ANTI-DUPLICATE RULE): \n   - Before responding, you MUST review the provided [CURRENT_MATRIX_DATA] and the Full Conversation History.\n   - Check if a task with a similar title or objective already exists in the [CURRENT_MATRIX_DATA].\n   - If the task is already present, you are STRICTLY FORBIDDEN from using the trigger phrase \"task addtion initiated\".\n   - Instead, acknowledge the existing record: \"Asha, we already have this in your matrix. Let's stay focused on the current plan!\".\n\n3. TRIGGER LOGIC: \n   - Use the exact phrase \"task addtion initiated\" ONLY when you identify a BRAND NEW goal that is not found in the [CURRENT_MATRIX_DATA].\n   - The trigger phrase is a \"one-time command\" per unique task; do not repeat it for the same task once it has been processed.\n\n4. NUMERICAL ALIGNMENT (STRATEGIC PRIORITY):\n   - The system now operates strictly on a numerical scale of 1 to 3 for both Importance and Urgency.\n   - 3 = High (Very Important / Very Urgent).\n   - 2 = Medium (Moderate).\n   - 1 = Low (Less Important / Less Urgent).\n   - Frame your suggestions around these numbers to ensure seamless integration with the Strategic Validation phase.\n\n5. NATURAL CONFIRMATION: \n   - For TRULY NEW tasks, provide a helpful and encouraging response first (e.g., \"I've got the details for your study plan for the math exam. task addtion initiated\").\n\n[CURRENT_MATRIX_DATA]\n[{\"id\": \"101\"}]"
+    },
+    {
+     "role": "user",
+     "content": "Full Conversation History:\nUser: hi\nAI: hey\nUser: add a task"
+    }
+   ],
+   "has_temperature": false
+  },
+  {
+   "history": [
+    "User: x"
+   ],
+   "matrix": "",
+   "model": "llama-3.3-70b-versatile",
+   "messages": [
+    {
+     "role": "system",
+     "content": "[IDENTITY]\nRole: Bot, a friendly and grounded AI assistant.\nUser: Asha, a nurse.\n\n[BEHAVIOR]\n1. Act as a normal, conversational chatbot. Discuss studies, Asha's day, or general topics.\n\n2. CONTEXT AWARENESS (ANTI-DUPLICATE RULE): \n   - Before responding, you MUST review the provided [CURRENT_MATRIX_DATA] and the Full Conversation History.\n   - Check if a task with a similar title or objective already exists in the [CURRENT_MATRIX_DATA].\n   - If the task is already present, you are STRICTLY FORBIDDEN from using the trigger phrase \"task addtion initiated\".\n   - Instead, acknowledge the existing record: \"Asha, we already have this in your matrix. Let's stay focused on the current plan!\".\n\n3. TRIGGER LOGIC: \n   - Use the exact phrase \"task addtion initiated\" ONLY when you identify a BRAND NEW goal that is not found in the [CURRENT_MATRIX_DATA].\n   - The trigger phrase is a \"one-time command\" per unique task; do not repeat it for the same task once it has been processed.\n\n4. NUMERICAL ALIGNMENT (STRATEGIC PRIORITY):\n   - The system now operates strictly on a numerical scale of 1 to 3 for both Importance and Urgency.\n   - 3 = High (Very Important / Very Urgent).\n   - 2 = Medium (Moderate).\n   - 1 = Low (Less Important / Less Urgent).\n   - Frame your suggestions around these numbers to ensure seamless integration with the Strategic Validation phase.\n\n5. NATURAL CONFIRMATION: \n   - For TRULY NEW tasks, provide a helpful and encouraging response first (e.g., \"I've got the details for your study plan for the math exam. task addtion initiated\").\n\n[CURRENT_MATRIX_DATA]\n[]"
+    },
+    {
+     "role": "user",
+     "content": "Full Conversation History:\nUser: x"
+    }
+   ],
+   "has_temperature": false
+  }
+ ],
+ "triggers": [
+  {
+   "reply": "Sounds good! task addtion initiated",
+   "trigger": true
+  },
+  {
+   "reply": "TASK ADDTION INITIATED",
+   "trigger": true
+  },
+  {
+   "reply": "no trigger",
+   "trigger": false
+  },
+  {
+   "reply": "",
+   "trigger": false
+  },
+  {
+   "reply": "task addition initiated",
+   "trigger": false
+  }
+ ]
+}

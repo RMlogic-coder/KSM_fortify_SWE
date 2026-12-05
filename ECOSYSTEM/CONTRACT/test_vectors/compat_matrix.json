@@ -1,0 +1,743 @@
+{
+ "vector_set": "compat_matrix",
+ "feature": "F024",
+ "version": 1,
+ "contract_status": "agreed",
+ "about": "Mixed-version compatibility (COMPATIBILITY.md CC1 to CC10, DATA_LAYOUT 'Extension slots' M1 to M8, CHG-001). Plain stored task records, no real task text. Plain module reading is in task_ext_read.json; formula f1 in completion_efficiency.json. Kinds: (1) review_current: record -> expect true/false, is the stored review/math current (done_ms equals done_at, module v known) (R8). (2) move: the old whole-task move transaction (copy the stored record, raise imp and urg, set updated_at, add ONE history line) on a record; expect.imp/urg are the new cell, expect.unchanged lists top-level keys that must stay byte for byte, expect.history_added is the number of new history lines. (3) write: a NEW client operation on the stored record (set_ext = write only the named module paths and the module v; set_fields = title and/or expected_at plus the history line given in `line`; done = set done (true: also done_at = at_ms) and optionally ext paths in the same update; implemented version of every module is 1). expect.refused true = nothing at all may be written; expect.changed = the exact sorted list of changed leaf paths EXCLUDING history lines (updated_at is always listed when something is written; its value is not compared); expect.history_added = number of new history lines; expect.old_attrs = what a client that knows only title, imp, urg, expected_at, done, done_at reads afterwards (null = absent; done absent = false); expect.unchanged = paths whose value must be identical before and after. Android runs this file through its own SYNC plan.",
+ "cases": [
+  {
+   "id": "c01",
+   "kind": "review_current",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793613600000
+   },
+   "expect": false,
+   "note": "old client completed, no ext: no current review (M1)"
+  },
+  {
+   "id": "c02",
+   "kind": "review_current",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793613600000,
+    "ext": {
+     "review": {
+      "v": 1,
+      "math": {
+       "f": "f1",
+       "done_ms": 1793613600000,
+       "active_ms": 3600000
+      }
+     }
+    }
+   },
+   "expect": true,
+   "note": "review.math.done_ms equals done_at"
+  },
+  {
+   "id": "c03",
+   "kind": "review_current",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793631600000,
+    "ext": {
+     "review": {
+      "v": 1,
+      "math": {
+       "f": "f1",
+       "done_ms": 1793613600000,
+       "active_ms": 3600000
+      }
+     }
+    }
+   },
+   "expect": false,
+   "note": "old client reopened and completed again: stale, treated as missing (M2, R8)"
+  },
+  {
+   "id": "c04",
+   "kind": "review_current",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793613600000,
+    "ext": {
+     "review": {
+      "v": 1,
+      "math": {
+       "f": "f1",
+       "done_ms": "x"
+      }
+     }
+    }
+   },
+   "expect": false,
+   "note": "done_ms is text: missing, never an error"
+  },
+  {
+   "id": "c05",
+   "kind": "review_current",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793613600000,
+    "ext": {
+     "review": {
+      "v": 2,
+      "math": {
+       "done_ms": 1793613600000
+      }
+     }
+    }
+   },
+   "expect": false,
+   "note": "review of a higher version is ignored whole (R2)"
+  },
+  {
+   "id": "c06",
+   "kind": "review_current",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793613600000,
+    "ext": {
+     "review": {
+      "v": 1,
+      "self": {
+       "rating": 4,
+       "at_ms": 1793613600000
+      }
+     }
+    }
+   },
+   "expect": false,
+   "note": "only a rating, no math: no current math"
+  },
+  {
+   "id": "c07",
+   "kind": "review_current",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793613600000,
+    "ext": {
+     "review": {
+      "math": {
+       "done_ms": 1793613600000
+      }
+     }
+    }
+   },
+   "expect": false,
+   "note": "no v: module is missing (R4)"
+  },
+  {
+   "id": "m01",
+   "kind": "move",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "ext": {
+     "plan": {
+      "v": 1,
+      "estimate_min": 60
+     },
+     "work": {
+      "v": 1,
+      "sessions": {
+       "s1793606400000-ab12": {
+        "start_ms": 1793606400000,
+        "stop_ms": 1793610000000,
+        "src": "timer",
+        "imp": 1,
+        "urg": 1,
+        "dev": "d-00000001"
+       }
+      }
+     },
+     "future_model": {
+      "v": 3,
+      "axes": {
+       "a": 1
+      }
+     }
+    },
+    "unknown_top": {
+     "v": 9,
+     "x": 1
+    },
+    "expected_at": "2026-11-03T08:00:00Z"
+   },
+   "op": {
+    "imp": 2,
+    "urg": 2
+   },
+   "expect": {
+    "imp": 2,
+    "urg": 2,
+    "unchanged": [
+     "title",
+     "created_at",
+     "expected_at",
+     "ext",
+     "unknown_top"
+    ],
+    "history_added": 1
+   },
+   "note": "whole-task move changes imp, urg, updated_at and one history line; every module and unknown field survives byte for byte (R7, M3, M7)"
+  },
+  {
+   "id": "m02",
+   "kind": "move",
+   "record": {
+    "title": "Task",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793613600000,
+    "ext": {
+     "plan": {
+      "v": 1,
+      "estimate_min": 60
+     },
+     "work": {
+      "v": 1,
+      "sessions": {
+       "s1793606400000-ab12": {
+        "start_ms": 1793606400000,
+        "stop_ms": 1793610000000,
+        "src": "timer",
+        "imp": 1,
+        "urg": 1,
+        "dev": "d-00000001"
+       },
+       "s1793620000000-cd34": {
+        "start_ms": 1793620000000,
+        "src": "timer",
+        "imp": 2,
+        "urg": 2,
+        "dev": "d-00000001"
+       }
+      }
+     },
+     "review": {
+      "v": 1,
+      "math": {
+       "f": "f1",
+       "done_ms": 1793613600000,
+       "active_ms": 3600000
+      }
+     }
+    }
+   },
+   "op": {
+    "imp": 3,
+    "urg": 3
+   },
+   "expect": {
+    "imp": 3,
+    "urg": 3,
+    "unchanged": [
+     "title",
+     "created_at",
+     "done",
+     "done_at",
+     "ext"
+    ],
+    "history_added": 1
+   },
+   "note": "a done task with a running session keeps all sessions and its review (M3)"
+  },
+  {
+   "id": "m03",
+   "kind": "move",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "ext": {
+     "work": {
+      "v": 2,
+      "sessions": {
+       "new_shape": {
+        "begin": 1
+       }
+      }
+     }
+    }
+   },
+   "op": {
+    "imp": 2,
+    "urg": 1
+   },
+   "expect": {
+    "imp": 2,
+    "urg": 1,
+    "unchanged": [
+     "title",
+     "ext"
+    ],
+    "history_added": 1
+   },
+   "note": "a module written by a newer client survives the move untouched (R2, R7)"
+  },
+  {
+   "id": "w01",
+   "kind": "write",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    }
+   },
+   "op": {
+    "kind": "set_ext",
+    "module": "plan",
+    "version": 1,
+    "fields": {
+     "estimate_min": 90
+    }
+   },
+   "expect": {
+    "refused": false,
+    "changed": [
+     "ext/plan/estimate_min",
+     "ext/plan/v",
+     "updated_at"
+    ],
+    "history_added": 1,
+    "old_attrs": {
+     "title": "Task",
+     "imp": 1,
+     "urg": 1,
+     "expected_at": null,
+     "done": false,
+     "done_at": null
+    }
+   },
+   "note": "new writer on old data: only own paths plus updated_at and one history line; old attributes unchanged (matrix row 4)"
+  },
+  {
+   "id": "w02",
+   "kind": "write",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "ext": {
+     "plan": {
+      "v": 1,
+      "estimate_min": 60
+     },
+     "work": {
+      "v": 1,
+      "sessions": {
+       "s1793606400000-ab12": {
+        "start_ms": 1793606400000,
+        "stop_ms": 1793610000000,
+        "src": "timer",
+        "imp": 1,
+        "urg": 1,
+        "dev": "d-00000001"
+       }
+      }
+     },
+     "future_model": {
+      "v": 3,
+      "axes": {
+       "a": 1
+      }
+     }
+    }
+   },
+   "op": {
+    "kind": "set_ext",
+    "module": "work",
+    "version": 1,
+    "fields": {
+     "sessions/s1793610000000-zz99": {
+      "start_ms": 1793610000000,
+      "src": "manual",
+      "imp": 1,
+      "urg": 1,
+      "dev": "d-00000002"
+     }
+    }
+   },
+   "expect": {
+    "refused": false,
+    "changed": [
+     "ext/work/sessions/s1793610000000-zz99/dev",
+     "ext/work/sessions/s1793610000000-zz99/imp",
+     "ext/work/sessions/s1793610000000-zz99/src",
+     "ext/work/sessions/s1793610000000-zz99/start_ms",
+     "ext/work/sessions/s1793610000000-zz99/urg",
+     "updated_at"
+    ],
+    "history_added": 1,
+    "old_attrs": {
+     "title": "Task",
+     "imp": 1,
+     "urg": 1,
+     "expected_at": null,
+     "done": false,
+     "done_at": null
+    },
+    "unchanged": [
+     "ext/plan",
+     "ext/future_model"
+    ]
+   },
+   "note": "writing one module never touches another module or an unknown one (R3, R5)"
+  },
+  {
+   "id": "w03",
+   "kind": "write",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "expected_at": "2026-11-03T08:00:00Z",
+    "ext": {
+     "plan": {
+      "v": 1,
+      "estimate_min": 60
+     },
+     "work": {
+      "v": 1,
+      "sessions": {
+       "s1793606400000-ab12": {
+        "start_ms": 1793606400000,
+        "stop_ms": 1793610000000,
+        "src": "timer",
+        "imp": 1,
+        "urg": 1,
+        "dev": "d-00000001"
+       }
+      }
+     },
+     "future_model": {
+      "v": 3,
+      "axes": {
+       "a": 1
+      }
+     }
+    }
+   },
+   "op": {
+    "kind": "set_fields",
+    "title": "Renamed",
+    "expected_at": "2026-11-05T08:00:00Z",
+    "line": "Edited: title, deadline"
+   },
+   "expect": {
+    "refused": false,
+    "changed": [
+     "expected_at",
+     "title",
+     "updated_at"
+    ],
+    "history_added": 1,
+    "old_attrs": {
+     "title": "Renamed",
+     "imp": 1,
+     "urg": 1,
+     "expected_at": "2026-11-05T08:00:00Z",
+     "done": false,
+     "done_at": null
+    },
+    "unchanged": [
+     "ext"
+    ]
+   },
+   "note": "title edit writes title, deadline edit writes expected_at (CC2); the old client shows both"
+  },
+  {
+   "id": "w04",
+   "kind": "write",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "expected_at": "2026-11-03T08:00:00Z"
+   },
+   "op": {
+    "kind": "done",
+    "done": true,
+    "at_ms": 1793613600000,
+    "ext": {
+     "module": "review",
+     "version": 1,
+     "fields": {
+      "math": {
+       "f": "f1",
+       "done_ms": 1793613600000
+      }
+     }
+    }
+   },
+   "expect": {
+    "refused": false,
+    "changed": [
+     "done",
+     "done_at",
+     "ext/review/math/done_ms",
+     "ext/review/math/f",
+     "ext/review/v",
+     "updated_at"
+    ],
+    "history_added": 1,
+    "old_attrs": {
+     "title": "Task",
+     "imp": 1,
+     "urg": 1,
+     "expected_at": "2026-11-03T08:00:00Z",
+     "done": true,
+     "done_at": 1793613600000
+    }
+   },
+   "note": "Done writes done and done_at AND the review in one update (CC2); old client sees a normally completed task"
+  },
+  {
+   "id": "w05",
+   "kind": "write",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793613600000,
+    "ext": {
+     "review": {
+      "v": 1,
+      "math": {
+       "f": "f1",
+       "done_ms": 1793613600000,
+       "active_ms": 3600000
+      }
+     }
+    }
+   },
+   "op": {
+    "kind": "done",
+    "done": false
+   },
+   "expect": {
+    "refused": false,
+    "changed": [
+     "done",
+     "updated_at"
+    ],
+    "history_added": 1,
+    "old_attrs": {
+     "title": "Task",
+     "imp": 1,
+     "urg": 1,
+     "expected_at": null,
+     "done": false,
+     "done_at": 1793613600000
+    },
+    "unchanged": [
+     "ext"
+    ]
+   },
+   "note": "Reopen flips done only; done_at and the stored review stay (the review is stale-checked on read, R8)"
+  },
+  {
+   "id": "w06",
+   "kind": "write",
+   "record": {
+    "title": "Task",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-01T08:00:00Z",
+    "updated_at": 1000,
+    "history": {
+     "h1": {
+      "at_ms": 1793520000000,
+      "line": "Created."
+     }
+    },
+    "ext": {
+     "work": {
+      "v": 2,
+      "sessions": {
+       "new_shape": {
+        "begin": 1
+       }
+      }
+     }
+    }
+   },
+   "op": {
+    "kind": "set_ext",
+    "module": "work",
+    "version": 1,
+    "fields": {
+     "sessions/s1793610000000-aaaa": {
+      "start_ms": 1793610000000,
+      "src": "timer",
+      "imp": 1,
+      "urg": 1,
+      "dev": "d-00000001"
+     }
+    }
+   },
+   "expect": {
+    "refused": true,
+    "changed": [],
+    "history_added": 0,
+    "old_attrs": {
+     "title": "Task",
+     "imp": 1,
+     "urg": 1,
+     "expected_at": null,
+     "done": false,
+     "done_at": null
+    },
+    "unchanged": [
+     "ext"
+    ]
+   },
+   "note": "the stored v is higher than the client implements: nothing is written (M6, R9)"
+  }
+ ]
+}

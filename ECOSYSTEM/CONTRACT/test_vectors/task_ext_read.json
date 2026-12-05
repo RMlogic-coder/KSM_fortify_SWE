@@ -1,0 +1,23 @@
+{
+  "vector_set": "task_ext_read",
+  "feature": "F023",
+  "version": 1,
+  "contract_status": "agreed",
+  "about": "Tolerant reader for task extension modules (DATA_LAYOUT 'Extension slots', rules R1, R2, R4). Each case: a stored task record (only the fields that matter), the module name and the version the CLIENT implements ('known_version'). 'expect' is the module the client may use (a copy), or null when the client must treat it as missing. A module with a HIGHER v is ignored whole; a LOWER v is read as it is (the writer then writes the latest v); a module that is not an object, or has no valid v (whole number of 1 or more), is missing. Unknown modules and fields never matter. No real task text.",
+  "cases": [
+    {"id": "r01", "record": {}, "module": "plan", "known_version": 1, "expect": null, "note": "no ext block"},
+    {"id": "r02", "record": {"ext": {}}, "module": "plan", "known_version": 1, "expect": null, "note": "module missing"},
+    {"id": "r03", "record": {"ext": {"plan": {"v": 1, "estimate_min": 90}}}, "module": "plan", "known_version": 1, "expect": {"v": 1, "estimate_min": 90}, "note": "same version"},
+    {"id": "r04", "record": {"ext": {"plan": {"v": 2, "estimate_min": 90}}}, "module": "plan", "known_version": 1, "expect": null, "note": "stored v higher than known: ignored whole (R2)"},
+    {"id": "r05", "record": {"ext": {"plan": {"v": 1, "estimate_min": 90}}}, "module": "plan", "known_version": 3, "expect": {"v": 1, "estimate_min": 90}, "note": "stored v lower than known: read old, write latest"},
+    {"id": "r06", "record": {"ext": {"Bad-Name": {"v": 1}}}, "module": "Bad-Name", "known_version": 1, "expect": null, "note": "a module name that breaks the rule is never used"},
+    {"id": "r07", "record": {"ext": {"plan": {"v": 1, "estimate_min": 90, "future_field": {"a": 1}}, "future_model": {"v": 9, "x": 1}}, "unknown_top": 5}, "module": "plan", "known_version": 1, "expect": {"v": 1, "estimate_min": 90, "future_field": {"a": 1}}, "note": "unknown siblings and unknown fields do not matter (R1); the module is returned whole"},
+    {"id": "r08", "record": {"ext": {"plan": "text"}}, "module": "plan", "known_version": 1, "expect": null, "note": "wrong type: missing (R4)"},
+    {"id": "r09", "record": {"ext": {"plan": [1, 2]}}, "module": "plan", "known_version": 1, "expect": null, "note": "a list: missing"},
+    {"id": "r10", "record": {"ext": {"plan": {"estimate_min": 90}}}, "module": "plan", "known_version": 1, "expect": null, "note": "no v: missing"},
+    {"id": "r11", "record": {"ext": {"plan": {"v": 0}}}, "module": "plan", "known_version": 1, "expect": null, "note": "v of 0 is not valid"},
+    {"id": "r12", "record": {"ext": {"plan": {"v": 1.5}}}, "module": "plan", "known_version": 2, "expect": null, "note": "v must be a whole number"},
+    {"id": "r13", "record": {"ext": {"plan": {"v": "1"}}}, "module": "plan", "known_version": 1, "expect": null, "note": "v as text is not valid"},
+    {"id": "r14", "record": {"ext": "oops"}, "module": "plan", "known_version": 1, "expect": null, "note": "ext itself is not an object"}
+  ]
+}

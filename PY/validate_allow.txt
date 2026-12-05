@@ -1,0 +1,10 @@
+# Files the secret scan skips because they hold obviously FAKE test keys. One path per line (relative to the project root), reason after '#'.
+# Add a file here only after checking the match is a dummy value. Never allow a real key.
+CODE/tests/test_settings_api.py    # dummy service-account JSON
+CODE/tests/test_settings_tests.py  # dummy service-account JSON
+CODE/tests/test_settings_store.py  # dummy service-account JSON
+CODE/tests/test_record_sync.py     # dummy Groq-style key to test redaction
+CODE/tests/test_prompt_store.py    # dummy Google-style key to test redaction
+CODE/tests/test_shared_settings.py # dummy Groq-style key
+CODE/tests/test_config_sync.py     # dummy Groq-style keys to test redaction
+CODE/tests/test_prompts_api.py     # dummy Groq-style key

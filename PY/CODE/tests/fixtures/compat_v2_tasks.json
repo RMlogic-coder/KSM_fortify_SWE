@@ -1,0 +1,273 @@
+{
+ "about": "Frozen stored task records for the compatibility matrix (PY T011). Plain made-up data, no real task text. Shapes follow schema 2 plus the ext modules of CHG-001. Times are UTC; created 2026-11-01T08:00:00Z, deadline 2026-11-03T08:00:00Z. Never edit a record to make a test pass: add a new one.",
+ "created_ms": 1793520000000,
+ "done2_ms": 1793631600000,
+ "done_ms": 1793613600000,
+ "due_ms": 1793692800000,
+ "session_key": "s1793606400000-ab12",
+ "tasks": {
+  "migrated": {
+   "created_at": "2026-11-01T08:00:00Z",
+   "done": true,
+   "done_at": 1793613600000,
+   "ext": {
+    "legacy": {
+     "batch": "b1",
+     "cell_src": "last_known",
+     "done_src": "deleted_at",
+     "from_id": "old-1",
+     "migrated_ms": 1793613600005,
+     "mode": "copy",
+     "v": 1
+    }
+   },
+   "history": {
+    "h1": {
+     "at_ms": 1793520000000,
+     "line": "Created."
+    },
+    "h2": {
+     "at_ms": 1793613600000,
+     "line": "Marked done."
+    }
+   },
+   "imp": 1,
+   "title": "Task H",
+   "updated_at": 1793613600000,
+   "urg": 3
+  },
+  "new_full": {
+   "created_at": "2026-11-01T08:00:00Z",
+   "expected_at": "2026-11-03T08:00:00Z",
+   "ext": {
+    "future_model": {
+     "axes": {
+      "a": 1,
+      "b": 2
+     },
+     "label": "unknown module",
+     "v": 3
+    },
+    "plan": {
+     "estimate_min": 60,
+     "note": "plan note",
+     "v": 1
+    },
+    "work": {
+     "sessions": {
+      "s1793606400000-ab12": {
+       "dev": "d-00000001",
+       "imp": 2,
+       "src": "timer",
+       "start_ms": 1793606400000,
+       "stop_ms": 1793610000000,
+       "urg": 2
+      }
+     },
+     "v": 1
+    }
+   },
+   "history": {
+    "h1": {
+     "at_ms": 1793520000000,
+     "line": "Created."
+    },
+    "h2": {
+     "at_ms": 1793520000010,
+     "line": "Estimate set to 60 min"
+    }
+   },
+   "imp": 1,
+   "title": "Task D",
+   "updated_at": 1793520009000,
+   "urg": 1
+  },
+  "new_running_done": {
+   "created_at": "2026-11-01T08:00:00Z",
+   "done": true,
+   "done_at": 1793613600000,
+   "expected_at": "2026-11-03T08:00:00Z",
+   "ext": {
+    "future_model": {
+     "v": 1,
+     "x": 1
+    },
+    "plan": {
+     "estimate_min": 60,
+     "v": 1
+    },
+    "review": {
+     "math": {
+      "active_ms": 3600000,
+      "at_ms": 1793613600000,
+      "calendar_ms": 93600000,
+      "created_ms": 1793520000000,
+      "done_ms": 1793613600000,
+      "due_ms": 1793692800000,
+      "eff_pct": 100,
+      "estimate_min": 60,
+      "f": "f1",
+      "imp": 2,
+      "margin_pct": 78,
+      "on_time": true,
+      "urg": 2
+     },
+     "v": 1
+    },
+    "work": {
+     "sessions": {
+      "s1793606400000-ab12": {
+       "dev": "d-00000001",
+       "imp": 2,
+       "src": "timer",
+       "start_ms": 1793606400000,
+       "stop_ms": 1793610000000,
+       "urg": 2
+      },
+      "s1793617200000-cd34": {
+       "dev": "d-00000001",
+       "imp": 2,
+       "src": "timer",
+       "start_ms": 1793617200000,
+       "urg": 2
+      }
+     },
+     "v": 1
+    }
+   },
+   "history": {
+    "h1": {
+     "at_ms": 1793520000000,
+     "line": "Created."
+    },
+    "h2": {
+     "at_ms": 1793613600000,
+     "line": "Marked done."
+    }
+   },
+   "imp": 2,
+   "title": "Task E",
+   "updated_at": 1793613600000,
+   "urg": 2
+  },
+  "old_deleted": {
+   "created_at": "2026-11-01T08:00:00Z",
+   "deleted": true,
+   "history": {
+    "h1": {
+     "at_ms": 1793520000000,
+     "line": "Created."
+    }
+   },
+   "imp": 1,
+   "title": "Task C",
+   "updated_at": 1793520000005,
+   "urg": 2
+  },
+  "old_done": {
+   "created_at": "2026-11-01T08:00:00Z",
+   "done": true,
+   "done_at": 1793613600000,
+   "history": {
+    "h1": {
+     "at_ms": 1793520000000,
+     "line": "Created."
+    },
+    "h2": {
+     "at_ms": 1793613600000,
+     "line": "Marked done."
+    }
+   },
+   "imp": 2,
+   "title": "Task B",
+   "updated_at": 1793613600000,
+   "urg": 2
+  },
+  "old_plain": {
+   "created_at": "2026-11-01T08:00:00Z",
+   "expected_at": "2026-11-03T08:00:00Z",
+   "history": {
+    "h1": {
+     "at_ms": 1793520000000,
+     "line": "Created."
+    }
+   },
+   "imp": 1,
+   "title": "Task A",
+   "updated_at": 1793520001000,
+   "urg": 1
+  },
+  "review_stale": {
+   "created_at": "2026-11-01T08:00:00Z",
+   "done": true,
+   "done_at": 1793631600000,
+   "expected_at": "2026-11-03T08:00:00Z",
+   "ext": {
+    "review": {
+     "math": {
+      "active_ms": 3600000,
+      "at_ms": 1793613600000,
+      "calendar_ms": 93600000,
+      "created_ms": 1793520000000,
+      "done_ms": 1793613600000,
+      "due_ms": 1793692800000,
+      "eff_pct": 100,
+      "estimate_min": 60,
+      "f": "f1",
+      "imp": 2,
+      "margin_pct": 78,
+      "on_time": true,
+      "urg": 2
+     },
+     "v": 1
+    }
+   },
+   "history": {
+    "h1": {
+     "at_ms": 1793520000000,
+     "line": "Created."
+    },
+    "h2": {
+     "at_ms": 1793613600000,
+     "line": "Marked done."
+    },
+    "h3": {
+     "at_ms": 1793613600001,
+     "line": "Reopened."
+    },
+    "h4": {
+     "at_ms": 1793631600000,
+     "line": "Marked done."
+    }
+   },
+   "imp": 2,
+   "title": "Task F",
+   "updated_at": 1793631600000,
+   "urg": 2
+  },
+  "work_v2": {
+   "created_at": "2026-11-01T08:00:00Z",
+   "ext": {
+    "work": {
+     "sessions": {
+      "new_shape": {
+       "begin": 1,
+       "end": 2
+      }
+     },
+     "v": 2
+    }
+   },
+   "history": {
+    "h1": {
+     "at_ms": 1793520000000,
+     "line": "Created."
+    }
+   },
+   "imp": 1,
+   "title": "Task G",
+   "updated_at": 1793520000007,
+   "urg": 1
+  }
+ }
+}

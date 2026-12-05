@@ -1,0 +1,576 @@
+{
+ "start": 1793600000000,
+ "rands": [
+  0.0,
+  0.11,
+  0.37,
+  0.52,
+  0.73,
+  0.99,
+  0.25,
+  0.61,
+  0.88,
+  0.05,
+  0.43,
+  0.77,
+  0.19
+ ],
+ "steps": [
+  {
+   "call": "add",
+   "title": "Submit lab report",
+   "imp": 2,
+   "urg": 2,
+   "expected_at": "2026-11-03 23:59:59"
+  },
+  {
+   "call": "add",
+   "title": "No deadline",
+   "imp": 1,
+   "urg": 1,
+   "task_id": "101"
+  },
+  {
+   "call": "add",
+   "title": "  Padded title  ",
+   "imp": 3,
+   "urg": 1,
+   "expected_at": "2026-12-01T10:00:00Z",
+   "created_at": "2026-11-01 08:00:00"
+  },
+  {
+   "call": "add",
+   "title": "",
+   "imp": 1,
+   "urg": 1
+  },
+  {
+   "call": "add",
+   "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "imp": 1,
+   "urg": 1
+  },
+  {
+   "call": "add",
+   "title": "Bad level",
+   "imp": 4,
+   "urg": 1
+  },
+  {
+   "call": "add",
+   "title": "Bad deadline",
+   "imp": 1,
+   "urg": 1,
+   "expected_at": "tomorrow"
+  },
+  {
+   "call": "add",
+   "title": "Bad id",
+   "imp": 1,
+   "urg": 1,
+   "task_id": "a/b"
+  },
+  {
+   "call": "move",
+   "id": "@0",
+   "imp": 3,
+   "urg": 3
+  },
+  {
+   "call": "move",
+   "id": "@0",
+   "imp": 1,
+   "urg": 1
+  },
+  {
+   "call": "move",
+   "id": "@1",
+   "imp": 2,
+   "urg": 1,
+   "line": "Moved by hand."
+  },
+  {
+   "call": "move",
+   "id": "@1",
+   "imp": 1,
+   "urg": 3
+  },
+  {
+   "call": "move",
+   "id": "zzz",
+   "imp": 2,
+   "urg": 2
+  },
+  {
+   "call": "move",
+   "id": "a/b",
+   "imp": 2,
+   "urg": 2
+  },
+  {
+   "call": "set_fields",
+   "id": "@0",
+   "title": "Submit final lab report",
+   "line": "Renamed."
+  },
+  {
+   "call": "set_fields",
+   "id": "@0",
+   "expected_at": "2026-12-01T10:00:00Z"
+  },
+  {
+   "call": "set_fields",
+   "id": "@0",
+   "expected_at": null
+  },
+  {
+   "call": "set_fields",
+   "id": "@0"
+  },
+  {
+   "call": "append_history",
+   "id": "@0",
+   "line": "Called the lab."
+  },
+  {
+   "call": "append_history",
+   "id": "@0",
+   "line": "Same event.",
+   "key": "h1793600999999-aaaa"
+  },
+  {
+   "call": "append_history",
+   "id": "@0",
+   "line": "Same event again.",
+   "key": "h1793600999999-aaaa"
+  },
+  {
+   "call": "set_done",
+   "id": "@0",
+   "done": true
+  },
+  {
+   "call": "set_done",
+   "id": "@0",
+   "done": false
+  },
+  {
+   "call": "escalate",
+   "id": "@2",
+   "urg": 3,
+   "key": "auto-24h",
+   "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+  },
+  {
+   "call": "escalate",
+   "id": "@2",
+   "urg": 3,
+   "key": "auto-24h",
+   "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+  },
+  {
+   "call": "escalate",
+   "id": "@2",
+   "urg": 2,
+   "key": "bad-key",
+   "line": ""
+  },
+  {
+   "call": "delete",
+   "id": "@1"
+  },
+  {
+   "call": "move",
+   "id": "@1",
+   "imp": 3,
+   "urg": 3
+  },
+  {
+   "call": "append_history",
+   "id": "@1",
+   "line": "note after delete"
+  },
+  {
+   "call": "set_done",
+   "id": "nope",
+   "done": true
+  },
+  {
+   "call": "offline",
+   "value": true
+  },
+  {
+   "call": "add",
+   "title": "Made offline",
+   "imp": 2,
+   "urg": 3
+  },
+  {
+   "call": "move",
+   "id": "@2",
+   "imp": 3,
+   "urg": 3
+  },
+  {
+   "call": "delete",
+   "id": "@2"
+  },
+  {
+   "call": "flush"
+  },
+  {
+   "call": "offline",
+   "value": false
+  },
+  {
+   "call": "flush"
+  },
+  {
+   "call": "add",
+   "title": "After reconnect",
+   "imp": 1,
+   "urg": 2
+  }
+ ],
+ "results": [
+  {
+   "call": "add",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "add",
+   "ok": true,
+   "state": "sent",
+   "task_id": "101"
+  },
+  {
+   "call": "add",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt1D72QlB-6MWizFb"
+  },
+  {
+   "call": "add",
+   "ok": false,
+   "state": "invalid",
+   "task_id": ""
+  },
+  {
+   "call": "add",
+   "ok": false,
+   "state": "invalid",
+   "task_id": ""
+  },
+  {
+   "call": "add",
+   "ok": false,
+   "state": "invalid",
+   "task_id": ""
+  },
+  {
+   "call": "add",
+   "ok": false,
+   "state": "invalid",
+   "task_id": "-P5Pt2RF-6MWizFbs2Ql"
+  },
+  {
+   "call": "add",
+   "ok": false,
+   "state": "invalid",
+   "task_id": ""
+  },
+  {
+   "call": "move",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "move",
+   "ok": true,
+   "state": "noop",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "move",
+   "ok": true,
+   "state": "sent",
+   "task_id": "101"
+  },
+  {
+   "call": "move",
+   "ok": true,
+   "state": "sent",
+   "task_id": "101"
+  },
+  {
+   "call": "move",
+   "ok": false,
+   "state": "missing",
+   "task_id": "zzz"
+  },
+  {
+   "call": "move",
+   "ok": false,
+   "state": "invalid",
+   "task_id": ""
+  },
+  {
+   "call": "set_fields",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "set_fields",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "set_fields",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "set_fields",
+   "ok": false,
+   "state": "invalid",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "append_history",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "append_history",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "append_history",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "set_done",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "set_done",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt0Ec-6MWizFbs2Ql"
+  },
+  {
+   "call": "escalate",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5Pt1D72QlB-6MWizFb"
+  },
+  {
+   "call": "escalate",
+   "ok": true,
+   "state": "noop",
+   "task_id": "-P5Pt1D72QlB-6MWizFb"
+  },
+  {
+   "call": "escalate",
+   "ok": false,
+   "state": "invalid",
+   "task_id": "-P5Pt1D72QlB-6MWizFb"
+  },
+  {
+   "call": "delete",
+   "ok": true,
+   "state": "sent",
+   "task_id": "101"
+  },
+  {
+   "call": "move",
+   "ok": true,
+   "state": "deleted",
+   "task_id": "101"
+  },
+  {
+   "call": "append_history",
+   "ok": true,
+   "state": "sent",
+   "task_id": "101"
+  },
+  {
+   "call": "set_done",
+   "ok": false,
+   "state": "missing",
+   "task_id": "nope"
+  },
+  {
+   "call": "offline"
+  },
+  {
+   "call": "add",
+   "ok": true,
+   "state": "queued",
+   "task_id": "-P5PtCCF2QlB-6MWizFb"
+  },
+  {
+   "call": "move",
+   "ok": true,
+   "state": "queued",
+   "task_id": "-P5Pt1D72QlB-6MWizFb"
+  },
+  {
+   "call": "delete",
+   "ok": true,
+   "state": "queued",
+   "task_id": "-P5Pt1D72QlB-6MWizFb"
+  },
+  {
+   "call": "flush",
+   "sent": 0,
+   "left": 3
+  },
+  {
+   "call": "offline"
+  },
+  {
+   "call": "flush",
+   "sent": 3,
+   "left": 0
+  },
+  {
+   "call": "add",
+   "ok": true,
+   "state": "sent",
+   "task_id": "-P5PtDf-Fbs2QlB-6MWi"
+  }
+ ],
+ "tree": {
+  "ksm": {
+   "tasks": {
+    "-P5Pt0Ec-6MWizFbs2Ql": {
+     "title": "Submit final lab report",
+     "imp": 3,
+     "urg": 3,
+     "created_at": "2026-11-02T06:13:21Z",
+     "updated_at": 1793700000000,
+     "history": {
+      "h1793600001000-gadn": {
+       "at_ms": 1793600001000,
+       "line": "Created."
+      },
+      "h1793600012000-gadn": {
+       "at_ms": 1793600012000,
+       "line": "Moved to importance 3, urgency 3."
+      },
+      "h1793600022000-1gad": {
+       "at_ms": 1793600022000,
+       "line": "Renamed."
+      },
+      "h1793600028000-adns": {
+       "at_ms": 1793600028000,
+       "line": "Called the lab."
+      },
+      "h1793600999999-aaaa": {
+       "at_ms": 1793600032000,
+       "line": "Same event again."
+      },
+      "h1793600034000-v5bp": {
+       "at_ms": 1793600034000,
+       "line": "Marked done."
+      },
+      "h1793600036000-gadn": {
+       "at_ms": 1793600036000,
+       "line": "Reopened."
+      }
+     },
+     "done": false,
+     "done_at": 1793600034000
+    },
+    "101": {
+     "title": "No deadline",
+     "imp": 2,
+     "urg": 3,
+     "created_at": "2026-11-02T06:13:23Z",
+     "updated_at": 1793700000000,
+     "history": {
+      "h1793600003000-09jv": {
+       "at_ms": 1793600003000,
+       "line": "Created."
+      },
+      "h1793600016000-bp1g": {
+       "at_ms": 1793600016000,
+       "line": "Moved by hand."
+      },
+      "h1793600018000-dns0": {
+       "at_ms": 1793600018000,
+       "line": "Moved to importance 1, urgency 3."
+      },
+      "h1793600046000-gadn": {
+       "at_ms": 1793600046000,
+       "line": "note after delete"
+      }
+     },
+     "deleted": true
+    },
+    "-P5Pt1D72QlB-6MWizFb": {
+     "title": "Padded title",
+     "imp": 3,
+     "urg": 3,
+     "created_at": "2026-11-01T02:30:00Z",
+     "expected_at": "2026-12-01T10:00:00Z",
+     "updated_at": 1793700000000,
+     "history": {
+      "h1793600005000-5bp1": {
+       "at_ms": 1793600005000,
+       "line": "Created."
+      },
+      "auto-24h": {
+       "at_ms": 1793600038000,
+       "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+      }
+     },
+     "deleted": true
+    },
+    "-P5PtCCF2QlB-6MWizFb": {
+     "title": "Made offline",
+     "imp": 2,
+     "urg": 3,
+     "created_at": "2026-11-02T06:14:10Z",
+     "updated_at": 1793700000000,
+     "history": {
+      "h1793600050000-5bp1": {
+       "at_ms": 1793600050000,
+       "line": "Created."
+      }
+     }
+    },
+    "-P5PtDf-Fbs2QlB-6MWi": {
+     "title": "After reconnect",
+     "imp": 1,
+     "urg": 2,
+     "created_at": "2026-11-02T06:14:16Z",
+     "updated_at": 1793700000000,
+     "history": {
+      "h1793600056000-9jv5": {
+       "at_ms": 1793600056000,
+       "line": "Created."
+      }
+     }
+    }
+   }
+  }
+ },
+ "pending": 0,
+ "rejected": 0,
+ "state": "synced"
+}

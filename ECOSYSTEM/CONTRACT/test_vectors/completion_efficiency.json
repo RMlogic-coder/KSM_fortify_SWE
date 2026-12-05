@@ -1,0 +1,422 @@
+{
+ "vector_set": "completion_efficiency",
+ "feature": "F019",
+ "version": 1,
+ "contract_status": "agreed",
+ "about": "Formula f1 of review/math (PHASE7_DESIGN section 4, CHG-001). Input = the 8 arguments of compute_math (times in UTC ms; due_ms and estimate_min may be null); expect = the review/math object exactly (optional keys absent, never null). Rounding is half up: floor(x + 0.5) on every platform, never the language's default rounding. eff_pct needs an estimate and active_ms of at least 60000; margin_pct needs a deadline later than created_ms; on_time is given whenever a deadline exists. Numbers only, no task text.",
+ "cases": [
+  {
+   "id": "c01",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "estimate_min": 60,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "calendar_ms": 7200000,
+    "estimate_min": 60,
+    "eff_pct": 100
+   },
+   "note": "on plan = 100"
+  },
+  {
+   "id": "c02",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 1800000,
+    "estimate_min": 60,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 1800000,
+    "calendar_ms": 7200000,
+    "estimate_min": 60,
+    "eff_pct": 200
+   },
+   "note": "twice as fast = 200"
+  },
+  {
+   "id": "c03",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "estimate_min": 30,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "calendar_ms": 7200000,
+    "estimate_min": 30,
+    "eff_pct": 50
+   },
+   "note": "half speed = 50"
+  },
+  {
+   "id": "c04",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "calendar_ms": 7200000
+   },
+   "note": "no estimate = no eff_pct"
+  },
+  {
+   "id": "c05",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 59999,
+    "estimate_min": 60,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 59999,
+    "calendar_ms": 7200000,
+    "estimate_min": 60
+   },
+   "note": "active under 60 s = no eff_pct"
+  },
+  {
+   "id": "c06",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 60000,
+    "estimate_min": 1,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 60000,
+    "calendar_ms": 7200000,
+    "estimate_min": 1,
+    "eff_pct": 100
+   },
+   "note": "active exactly 60 s counts"
+  },
+  {
+   "id": "c07",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": 1793636000000,
+    "done_ms": 1793614400000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793614400000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793614400000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793614400000,
+    "active_ms": 3600000,
+    "calendar_ms": 14400000,
+    "due_ms": 1793636000000,
+    "margin_pct": 60,
+    "on_time": true
+   },
+   "note": "finished early: positive margin, on time"
+  },
+  {
+   "id": "c08",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": 1793636000000,
+    "done_ms": 1793643200000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793643200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793643200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793643200000,
+    "active_ms": 3600000,
+    "calendar_ms": 43200000,
+    "due_ms": 1793636000000,
+    "margin_pct": -20,
+    "on_time": false
+   },
+   "note": "finished late: negative margin, not on time"
+  },
+  {
+   "id": "c09",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "calendar_ms": 7200000
+   },
+   "note": "no deadline = no margin and no on_time"
+  },
+  {
+   "id": "c10",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "calendar_ms": 7200000,
+    "due_ms": 1793600000000,
+    "on_time": false
+   },
+   "note": "deadline equal to created = no margin (on_time still given)"
+  },
+  {
+   "id": "c11",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": 1793596400000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "calendar_ms": 7200000,
+    "due_ms": 1793596400000,
+    "on_time": false
+   },
+   "note": "deadline before created = no margin"
+  },
+  {
+   "id": "c12",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 480000,
+    "estimate_min": 5,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 480000,
+    "calendar_ms": 7200000,
+    "estimate_min": 5,
+    "eff_pct": 63
+   },
+   "note": "eff x.5 rounds up (62.5 -> 63; round-half-even would give 62)"
+  },
+  {
+   "id": "c13",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": 1793628800000,
+    "done_ms": 1793610800000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793610800000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793610800000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793610800000,
+    "active_ms": 3600000,
+    "calendar_ms": 10800000,
+    "due_ms": 1793628800000,
+    "margin_pct": 63,
+    "on_time": true
+   },
+   "note": "margin x.5 rounds up (62.5 -> 63)"
+  },
+  {
+   "id": "c14",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": 1793628800000,
+    "done_ms": 1793632400000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793632400000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793632400000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793632400000,
+    "active_ms": 3600000,
+    "calendar_ms": 32400000,
+    "due_ms": 1793628800000,
+    "margin_pct": -12,
+    "on_time": false
+   },
+   "note": "negative margin x.5 rounds toward plus (-12.5 -> -12)"
+  },
+  {
+   "id": "c15",
+   "input": {
+    "created_ms": 1793600000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 60000,
+    "estimate_min": 600,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793600000000,
+    "done_ms": 1793607200000,
+    "active_ms": 60000,
+    "calendar_ms": 7200000,
+    "estimate_min": 600,
+    "eff_pct": 60000
+   },
+   "note": "efficiency is stored uncapped (screens cap at 999)"
+  },
+  {
+   "id": "c16",
+   "input": {
+    "created_ms": 1793618000000,
+    "due_ms": null,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "estimate_min": null,
+    "imp": 2,
+    "urg": 3,
+    "at_ms": 1793607200000
+   },
+   "expect": {
+    "f": "f1",
+    "at_ms": 1793607200000,
+    "imp": 2,
+    "urg": 3,
+    "created_ms": 1793618000000,
+    "done_ms": 1793607200000,
+    "active_ms": 3600000,
+    "calendar_ms": 0
+   },
+   "note": "done before created: calendar_ms is 0"
+  }
+ ]
+}

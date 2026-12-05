@@ -1,0 +1,1568 @@
+[
+ {
+  "name": "add to empty",
+  "snap": {},
+  "ops": [
+   {
+    "op": "add",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "task": {
+     "title": "Made offline",
+     "imp": 1,
+     "urg": 1,
+     "created_at": "2026-11-03T08:00:00Z",
+     "expected_at": "2026-11-04T18:29:59Z"
+    },
+    "line": "[MANUAL] Created."
+   }
+  ],
+  "expected": {
+   "p1": {
+    "title": "Made offline",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-03T08:00:00Z",
+    "expected_at": "2026-11-04T18:29:59Z",
+    "history": {
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "add without line",
+  "snap": {},
+  "ops": [
+   {
+    "op": "add",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "task": {
+     "title": "Made offline",
+     "imp": 1,
+     "urg": 1,
+     "created_at": "2026-11-03T08:00:00Z",
+     "expected_at": "2026-11-04T18:29:59Z"
+    }
+   }
+  ],
+  "expected": {
+   "p1": {
+    "title": "Made offline",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-03T08:00:00Z",
+    "expected_at": "2026-11-04T18:29:59Z",
+    "history": {
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "add without key",
+  "snap": {},
+  "ops": [
+   {
+    "op": "add",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "task": {
+     "title": "Made offline",
+     "imp": 1,
+     "urg": 1,
+     "created_at": "2026-11-03T08:00:00Z",
+     "expected_at": "2026-11-04T18:29:59Z"
+    },
+    "line": "Created."
+   }
+  ],
+  "expected": {
+   "p1": {
+    "title": "Made offline",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-03T08:00:00Z",
+    "expected_at": "2026-11-04T18:29:59Z",
+    "history": {
+     "h0": {
+      "at_ms": 1793600001000,
+      "line": "Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "add when already there keeps the stored task",
+  "snap": {
+   "p1": {
+    "title": "Stored",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "add",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "task": {
+     "title": "Made offline",
+     "imp": 1,
+     "urg": 1,
+     "created_at": "2026-11-03T08:00:00Z",
+     "expected_at": "2026-11-04T18:29:59Z"
+    },
+    "line": "x"
+   }
+  ],
+  "expected": {
+   "p1": {
+    "title": "Stored",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "add twice",
+  "snap": {},
+  "ops": [
+   {
+    "op": "add",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "task": {
+     "title": "Made offline",
+     "imp": 1,
+     "urg": 1,
+     "created_at": "2026-11-03T08:00:00Z",
+     "expected_at": "2026-11-04T18:29:59Z"
+    }
+   },
+   {
+    "op": "add",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "task": {
+     "title": "Made offline",
+     "imp": 1,
+     "urg": 1,
+     "created_at": "2026-11-03T08:00:00Z",
+     "expected_at": "2026-11-04T18:29:59Z"
+    }
+   }
+  ],
+  "expected": {
+   "p1": {
+    "title": "Made offline",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-03T08:00:00Z",
+    "expected_at": "2026-11-04T18:29:59Z",
+    "history": {
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move up both",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 3,
+    "line": "[MANUAL] Migrated: 1,1 -> 2,3"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "[MANUAL] Migrated: 1,1 -> 2,3"
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move urgency only",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 3
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "Moved to importance 2, urgency 3."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move never lowers",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 3,
+    "urg": 3,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 1,
+    "urg": 1,
+    "line": "down"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 3,
+    "urg": 3,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move mixed keeps the higher of each",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 3,
+    "urg": 1,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 3,
+    "line": "mixed"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 3,
+    "urg": 3,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "mixed"
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move to same cell is nothing",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 2,
+    "line": "same"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move without line gets the default text",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 3,
+    "urg": 2
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 3,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "Moved to importance 3, urgency 2."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move of a missing task",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "zzz",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 3,
+    "urg": 3
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move of a deleted task",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "deleted": true
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 3,
+    "urg": 3
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "deleted": true
+   }
+  }
+ },
+ {
+  "name": "move twice",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 2
+   },
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 2
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "Moved to importance 2, urgency 2."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "auto escalation key",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "auto-24h",
+    "imp": 1,
+    "urg": 3,
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "auto-24h": {
+      "at_ms": 1793600001000,
+      "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move on a task without history",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 1,
+    "urg": 1
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 2,
+    "line": "m"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "history": {
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "m"
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "move on a task with a broken history",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 1,
+    "urg": 1,
+    "history": "oops"
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 2,
+    "line": "m"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "history": {
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "m"
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "delete",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "delete",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "deleted": true
+   }
+  }
+ },
+ {
+  "name": "delete of a missing task",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "delete",
+    "id": "zzz",
+    "at_ms": 1793600001000,
+    "op_id": "x"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "delete twice",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "delete",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x"
+   },
+   {
+    "op": "delete",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "deleted": true
+   }
+  }
+ },
+ {
+  "name": "anything after a delete is ignored",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "delete",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x"
+   },
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 3,
+    "urg": 3
+   },
+   {
+    "op": "history",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600002000-cccc",
+    "line": "late"
+   },
+   {
+    "op": "done",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600003000-dddd",
+    "done": true
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "deleted": true
+   }
+  }
+ },
+ {
+  "name": "done",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "done",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "done": true
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "Marked done."
+     }
+    },
+    "done": true,
+    "done_at": 1793600001000
+   }
+  }
+ },
+ {
+  "name": "reopen",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "done": true,
+    "done_at": 1793599999999
+   }
+  },
+  "ops": [
+   {
+    "op": "done",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "done": false
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "Reopened."
+     }
+    },
+    "done": false,
+    "done_at": 1793599999999
+   }
+  }
+ },
+ {
+  "name": "history entry",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "history",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "line": "[MANUAL] a note"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "[MANUAL] a note"
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "history entry with empty line",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "history",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "line": ""
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": ""
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "set title and deadline",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "expected_at": "2026-11-05T00:00:00Z"
+   }
+  },
+  "ops": [
+   {
+    "op": "set",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "fields": {
+     "title": "New",
+     "expected_at": "2026-11-09T10:00:00Z"
+    },
+    "line": "[MANUAL] edit"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "New",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "[MANUAL] edit"
+     }
+    },
+    "expected_at": "2026-11-09T10:00:00Z"
+   }
+  }
+ },
+ {
+  "name": "set clears the deadline",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "expected_at": "2026-11-05T00:00:00Z"
+   }
+  },
+  "ops": [
+   {
+    "op": "set",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "fields": {
+     "expected_at": null
+    },
+    "line": ""
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "set without line writes no history",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "set",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "fields": {
+     "title": "Only title"
+    }
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "Only title",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "unknown operation changes nothing",
+  "snap": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "frobnicate",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb"
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "operation on a record without a title",
+  "snap": {
+   "a": {
+    "imp": 1,
+    "urg": 1
+   }
+  },
+  "ops": [
+   {
+    "op": "delete",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x"
+   }
+  ],
+  "expected": {
+   "a": {
+    "imp": 1,
+    "urg": 1
+   }
+  }
+ },
+ {
+  "name": "sequence add move delete",
+  "snap": {},
+  "ops": [
+   {
+    "op": "add",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "task": {
+     "title": "Made offline",
+     "imp": 1,
+     "urg": 1,
+     "created_at": "2026-11-03T08:00:00Z",
+     "expected_at": "2026-11-04T18:29:59Z"
+    },
+    "line": "c"
+   },
+   {
+    "op": "move",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600002000-cccc",
+    "imp": 2,
+    "urg": 3,
+    "line": "m"
+   },
+   {
+    "op": "delete",
+    "id": "p1",
+    "at_ms": 1793600001000,
+    "op_id": "x"
+   }
+  ],
+  "expected": {
+   "p1": {
+    "title": "Made offline",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-11-03T08:00:00Z",
+    "expected_at": "2026-11-04T18:29:59Z",
+    "history": {
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "c"
+     },
+     "h1793600002000-cccc": {
+      "at_ms": 1793600001000,
+      "line": "m"
+     }
+    },
+    "deleted": true
+   }
+  }
+ },
+ {
+  "name": "two tasks and a mix",
+  "snap": {
+   "a": {
+    "title": "A",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   },
+   "b": {
+    "title": "B",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "move",
+    "id": "a",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600001000-bbbb",
+    "imp": 2,
+    "urg": 1,
+    "line": "a up"
+   },
+   {
+    "op": "delete",
+    "id": "b",
+    "at_ms": 1793600001000,
+    "op_id": "x"
+   },
+   {
+    "op": "add",
+    "id": "c",
+    "at_ms": 1793600001000,
+    "op_id": "x",
+    "key": "h1793600002000-cccc",
+    "task": {
+     "title": "Made offline",
+     "imp": 1,
+     "urg": 1,
+     "created_at": "2026-11-03T08:00:00Z",
+     "expected_at": "2026-11-04T18:29:59Z"
+    }
+   }
+  ],
+  "expected": {
+   "a": {
+    "title": "A",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     },
+     "h1793600001000-bbbb": {
+      "at_ms": 1793600001000,
+      "line": "a up"
+     }
+    }
+   },
+   "b": {
+    "title": "B",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "deleted": true
+   },
+   "c": {
+    "title": "Made offline",
+    "imp": 1,
+    "urg": 1,
+    "created_at": "2026-11-03T08:00:00Z",
+    "expected_at": "2026-11-04T18:29:59Z",
+    "history": {
+     "h1793600002000-cccc": {
+      "at_ms": 1793600001000,
+      "line": "Created."
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "op id given as a number",
+  "snap": {
+   "7": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    }
+   }
+  },
+  "ops": [
+   {
+    "op": "delete",
+    "id": 7,
+    "at_ms": 1793600000000,
+    "op_id": "y"
+   }
+  ],
+  "expected": {
+   "7": {
+    "title": "T",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-11-02T10:00:00Z",
+    "updated_at": 1793599995000,
+    "history": {
+     "h1793599990000-aaaa": {
+      "at_ms": 1793599990000,
+      "line": "[MANUAL] Created."
+     }
+    },
+    "deleted": true
+   }
+  }
+ }
+]

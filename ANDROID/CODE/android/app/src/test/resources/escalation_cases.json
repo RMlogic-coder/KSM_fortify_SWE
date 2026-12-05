@@ -1,0 +1,581 @@
+{
+ "now": "2026-11-02T12:00:00Z",
+ "cases": [
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-03T12:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-03T12:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-03T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-03T12:00:01Z"
+   },
+   "out": {
+    "urg": 2,
+    "key": "auto-1w",
+    "line": "[AUTO] Urgency raised to 2: 7 days or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-03T12:00:01Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-03T12:00:01Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T15:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T15:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T15:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-09T12:00:00Z"
+   },
+   "out": {
+    "urg": 2,
+    "key": "auto-1w",
+    "line": "[AUTO] Urgency raised to 2: 7 days or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-09T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-09T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-09T12:00:01Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-09T12:00:01Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-09T12:00:01Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-05T12:00:00Z"
+   },
+   "out": {
+    "urg": 2,
+    "key": "auto-1w",
+    "line": "[AUTO] Urgency raised to 2: 7 days or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-05T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-05T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T13:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T13:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T13:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-09-23T12:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-09-23T12:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-09-23T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T12:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T12:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-12-02T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-12-02T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 3,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-12-02T12:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z",
+    "done": true
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z",
+    "done": true,
+    "done_at": 1
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z",
+    "deleted": true
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z",
+    "done": false
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": ""
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "tomorrow"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-03 18:29:59"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-03T18:29:59"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": 12345
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": null
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": "x",
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": "2",
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 2.0,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1.9,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": null,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z"
+   },
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": true,
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-02T14:00:00Z"
+   },
+   "out": {
+    "urg": 3,
+    "key": "auto-24h",
+    "line": "[AUTO] Urgency raised to 3: 24 hours or less left."
+   }
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": "1",
+    "created_at": "2026-10-03T12:00:00Z",
+    "expected_at": "2026-11-05T12:00:00Z"
+   },
+   "out": {
+    "urg": 2,
+    "key": "auto-1w",
+    "line": "[AUTO] Urgency raised to 2: 7 days or less left."
+   }
+  },
+  {
+   "rec": "not a record",
+   "out": null
+  },
+  {
+   "rec": null,
+   "out": null
+  },
+  {
+   "rec": 5,
+   "out": null
+  },
+  {
+   "rec": [],
+   "out": null
+  },
+  {
+   "rec": {
+    "title": "t",
+    "imp": 2,
+    "urg": 1,
+    "created_at": "2026-10-03T12:00:00Z"
+   },
+   "out": null
+  }
+ ]
+}
