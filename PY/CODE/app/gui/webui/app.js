@@ -1436,9 +1436,16 @@
     });
   }
 
+  var FROZEN_SETTINGS_KEYS = {
+    GROQ_API_KEY: true,
+    GEMINI_API_KEY: true,
+    FIREBASE_DATABASE_URL: true
+  };
+
   function buildValueCell(e) {
     var cell = el("div", "ksm-set-value");
     var btns = el("div", "ksm-set-btns");
+    var isFrozen = !!FROZEN_SETTINGS_KEYS[e.key];
 
     if (e.kind === "bool") {
       var sw = el("label", "ksm-switch");
@@ -1467,7 +1474,7 @@
       var fb = settingsData.firebase_file;
       cell.appendChild(el("span", fb ? "val" : "val empty", fb ? (fb.in_store ? "Imported file in the config folder" : fb.path) : "No file imported"));
       cell.appendChild(makeBadge(e));
-    } else if (editing[e.key]) {
+    } else if (!isFrozen && editing[e.key]) {
       var inp = document.createElement("input");
       inp.type = e.kind === "secret" ? "password" : "text";
       inp.value = drafts[e.key] !== undefined ? drafts[e.key] : (e.kind === "secret" ? "" : e.value);
@@ -1524,18 +1531,24 @@
     }
 
     // buttons that are not part of an open editor
-    if (!editing[e.key] && e.kind !== "bool" && e.kind !== "choice" && e.key !== "FIREBASE_SERVICE_ACCOUNT_PATH") {
-      var edit = el("button", "ksm-btn ghost", e.kind === "secret" && !e.is_set ? "Add" : "Edit");
-      edit.type = "button";
-      edit.addEventListener("click", function () { editing[e.key] = true; renderSettings(); });
-      btns.appendChild(edit);
-    }
-    if (!editing[e.key] && e.stored && e.key !== "FIREBASE_SERVICE_ACCOUNT_PATH") {
-      var del = el("button", "ksm-btn ghost" + (confirmKey === e.key ? " danger" : ""), confirmKey === e.key ? "Confirm?" : (e.kind === "secret" ? "Delete" : "Reset"));
-      del.type = "button";
-      del.title = e.kind === "secret" ? "Remove the saved key" : "Go back to the default";
-      del.addEventListener("click", function () { askDelete(e, del); });
-      btns.appendChild(del);
+    if (isFrozen) {
+      var lockedBadge = el("span", "ksm-badge locked", "FROZEN");
+      lockedBadge.title = "This setting is frozen on the Settings page.";
+      btns.appendChild(lockedBadge);
+    } else {
+      if (!editing[e.key] && e.kind !== "bool" && e.kind !== "choice" && e.key !== "FIREBASE_SERVICE_ACCOUNT_PATH") {
+        var edit = el("button", "ksm-btn ghost", e.kind === "secret" && !e.is_set ? "Add" : "Edit");
+        edit.type = "button";
+        edit.addEventListener("click", function () { editing[e.key] = true; renderSettings(); });
+        btns.appendChild(edit);
+      }
+      if (!editing[e.key] && e.stored && e.key !== "FIREBASE_SERVICE_ACCOUNT_PATH") {
+        var del = el("button", "ksm-btn ghost" + (confirmKey === e.key ? " danger" : ""), confirmKey === e.key ? "Confirm?" : (e.kind === "secret" ? "Delete" : "Reset"));
+        del.type = "button";
+        del.title = e.kind === "secret" ? "Remove the saved key" : "Go back to the default";
+        del.addEventListener("click", function () { askDelete(e, del); });
+        btns.appendChild(del);
+      }
     }
     return { cell: cell, btns: btns };
   }
